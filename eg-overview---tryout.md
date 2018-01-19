@@ -14,6 +14,7 @@
 <hr><LI><A name=abc-def-ghi>
 <h3>abc-def-ghi : Redirection example</h3></A>
 <img src=eg-ss-10.jpg>
+![eg-ss-10.jpg](http://yume3.sourceforge.net/yume3/web/eg-ss-10.jpg)
 <br>Link to <a href="../examples/abc-def-ghi">code</a>
 <br><strong>abc-def-ghi</strong> contains a yume command of the form "yume ... > t",
 which causes standard output from yume and its abc and def
