@@ -106,6 +106,9 @@ u.  File u can be displayed via the "cat u to stderr" button.
 <img src=../blob/master/web/eg-ss-11.jpg>
 <img src=../blob/master/web/eg-ss-12.jpg>
 <img src=../blob/master/web/eg-ss-13.jpg>
+[[../blob/master/web/eg-ss-11.jpg]]
+[[../blob/master/web/eg-ss-12.jpg]]
+[[../blob/master/web/eg-ss-13.jpg]]
 <br>Link to <a href="../blob/master/examples/button-widths">code</a>
 <br><strong>button-widths</strong> contains three yume commands
 illustrating the -bw (button widths) switch without a -at switch.  The
