@@ -3,6 +3,7 @@
 ## `man yume` :
 A version of text from `man yume` is [available here.](https://github.com/ghjwp7/yume3/wiki/Text-from-yume-man-page)  Later it will be replaced with a better rendition.
 
-## Demo screen shots :
+## Demo screen shots : 
+A .pdf version of yume demo screen shots is [available here.](https://github.com/ghjwp7/yume3/blob/master/web/eg-overview.pdf)  [Its links to code and explications don't work.] (ca. 687 KB)
 
-A .pdf version of yume demo screen shots is [available here.](https://github.com/ghjwp7/yume3/blob/master/web/eg-overview.pdf)  [That document's links to code of examples and to explications of examples don't work.]
+An HTML version of yume demo screen shots appears in the `web` subdirectory of this repository.  There is one HTML file, `eg-overview.html`, and 44 .jpg files.  (ca. 650 KB total)
