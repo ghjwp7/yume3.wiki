@@ -76,9 +76,9 @@
 <!--begin list of examples, in form:
 <hr><LI><A name=xx>
 <h3>xx :  example</h3></A>
-<img src=web/eg-ss-2x.jpg>
-<br>Link to <a href="examples/xx">code</a>
-<br>Link to <a href="examples/xx.txt">explanatory note</a>
+<img src=../tree/master/web/eg-ss-2x.jpg>
+<br>Link to <a href="../tree/master/examples/xx">code</a>
+<br>Link to <a href="../tree/master/examples/xx.txt">explanatory note</a>
 <br><strong>xx</strong> contains a yume command illustrating the...
 <br><hr><A href=#>Return to top</a>
 </LI>
@@ -87,8 +87,8 @@
 <UL>
 <hr><LI><A name=abc-def-ghi>
 <h3>abc-def-ghi : Redirection example</h3></A>
-<img src=web/eg-ss-10.jpg>
-<br>Link to <a href="examples/abc-def-ghi">code</a>
+<img src=../tree/master/web/eg-ss-10.jpg>
+<br>Link to <a href="../tree/master/examples/abc-def-ghi">code</a>
 <br><strong>abc-def-ghi</strong> contains a yume command of the form "yume ... > t",
 which causes standard output from yume and its abc and def
 subprocesses to be directed into file t.  (Standard output from ghi is
@@ -103,10 +103,10 @@ u.  File u can be displayed via the "cat u to stderr" button.
 
 <hr><LI><A name=button-widths>
 <h3>button-widths :  Control of relative-widths example</h3></A>
-<img src=web/eg-ss-11.jpg>
-<img src=web/eg-ss-12.jpg>
-<img src=web/eg-ss-13.jpg>
-<br>Link to <a href="examples/button-widths">code</a>
+<img src=../tree/master/web/eg-ss-11.jpg>
+<img src=../tree/master/web/eg-ss-12.jpg>
+<img src=../tree/master/web/eg-ss-13.jpg>
+<br>Link to <a href="../tree/master/examples/button-widths">code</a>
 <br><strong>button-widths</strong> contains three yume commands
 illustrating the -bw (button widths) switch without a -at switch.  The
 generated menus are shown above (at 2/3 scale), within frames that show
@@ -124,12 +124,12 @@ each get 2/7 of the line width, and the other button gets 1/7.
 
 <hr><LI><A name=bw-and-quanta>
 <h3>bw-and-quanta :  -at, -bw, -de, and -in examples</h3></A>
-<img src=web/eg-ss-14.jpg>
-<img src=web/eg-ss-15.jpg>
-<img src=web/eg-ss-16.jpg>
-<img src=web/eg-ss-17.jpg>
-<br>Link to <a href="examples/bw-and-quanta">code</a>
-<br>Link to <a href="examples/bw-and-quanta.txt">explanatory note</a>
+<img src=../tree/master/web/eg-ss-14.jpg>
+<img src=../tree/master/web/eg-ss-15.jpg>
+<img src=../tree/master/web/eg-ss-16.jpg>
+<img src=../tree/master/web/eg-ss-17.jpg>
+<br>Link to <a href="../tree/master/examples/bw-and-quanta">code</a>
+<br>Link to <a href="../tree/master/examples/bw-and-quanta.txt">explanatory note</a>
 <br><strong>bw-and-quanta</strong> contains four yume commands to
 produce four menus (shown above at 2/3 scale), demonstrating effects
 of different sets of button-size controls.  All the menus have the
@@ -154,9 +154,9 @@ note</a> for further information about this example.
 
 <hr><LI><A name=calc-wrap>
 <h3>calc-wrap : -iv example</h3></A>
-<img src=web/eg-ss-18.jpg>
-<br>Link to <a href="examples/calc-wrap">code</a>
-<br>Link to <a href="examples/calc-wrap.txt">explanatory note</a>
+<img src=../tree/master/web/eg-ss-18.jpg>
+<br>Link to <a href="../tree/master/examples/calc-wrap">code</a>
+<br>Link to <a href="../tree/master/examples/calc-wrap.txt">explanatory note</a>
 <br><strong>calc-wrap</strong> contains a yume command illustrating
 use of -iv fields to set environment variables.  It makes a gui
 wrapper for a command-line-style calculation program, with edit-boxes
@@ -168,10 +168,10 @@ further information about this example.
 
 <hr><LI><A name=calc-wrap2>
 <h3>calc-wrap2 : -at and -bw examples</h3></A>
-<img src=web/eg-ss-19.jpg>
-<img src=web/eg-ss-20.jpg>
-<br>Link to <a href="examples/calc-wrap2">code</a>
-<br>Link to <a href="examples/calc-wrap2.txt">explanatory note</a>
+<img src=../tree/master/web/eg-ss-19.jpg>
+<img src=../tree/master/web/eg-ss-20.jpg>
+<br>Link to <a href="../tree/master/examples/calc-wrap2">code</a>
+<br>Link to <a href="../tree/master/examples/calc-wrap2.txt">explanatory note</a>
 <br><strong>calc-wrap2</strong> demonstrates several -bw
 (button-width) settings.  calc-wrap2 creates 8 menus (two of which are
 shown above at 2/3 scale), all having the same sets of buttons, but
@@ -185,9 +185,9 @@ further information about this example.
 
 <hr><LI><A name=date-of-file>
 <h3>date-of-file :  Meta-mode-controls example</h3></A>
-<img src=web/eg-ss-21.jpg>
-<br>Link to <a href="examples/date-of-file">code</a>
-<br>Link to <a href="examples/date-of-file.txt">explanatory note</a>
+<img src=../tree/master/web/eg-ss-21.jpg>
+<br>Link to <a href="../tree/master/examples/date-of-file">code</a>
+<br>Link to <a href="../tree/master/examples/date-of-file.txt">explanatory note</a>
 <p><strong>date-of-file</strong> contains commands illustrating
 yume's meta-mode controls.  A meta-mode control is a percent sign and
 a code character at the beginning of a command, by which yume's usual
@@ -211,8 +211,8 @@ and <a href="../doc/yume-meta.txt"> yume-meta(1) [text]</a> or
 <hr><LI><A name=errors-demo>
 <h3>errors-demo : Error-messages example</h3></A>
 [This example produces console output, no images.]
-<br>Link to <a href="examples/errors-demo">code</a>
-<br>Link to <a href="examples/errors-demo.txt">explanatory note</a>
+<br>Link to <a href="../tree/master/examples/errors-demo">code</a>
+<br>Link to <a href="../tree/master/examples/errors-demo.txt">explanatory note</a>
 <br><strong>errors-demo</strong> displays examples of error codes that
 occur when yume is invoked incorrectly.
 The <a href="errors-demo.txt">explanatory note</a> has a few more
@@ -222,8 +222,8 @@ comments and shows the output as of March, 2009.
 
 <hr><LI><A name=example-starter1>
 <h3>example-starter1</h3></A>
-<img src=web/eg-ss-22.jpg>
-<br>Link to <a href="examples/example-starter1">code</a>
+<img src=../tree/master/web/eg-ss-22.jpg>
+<br>Link to <a href="../tree/master/examples/example-starter1">code</a>
 <br><strong>example-starter1</strong> was an early version of a yume
 menu to start yume examples.  It has a fixed list of buttons.  It is
 an example of a small menu with several rows of buttons.
@@ -233,8 +233,8 @@ an example of a small menu with several rows of buttons.
 <hr><LI><A name=example-starter2>
 <h3>example-starter2</h3></A>
 [Image shown half-scale and truncated for brevity]
-<img src=web/eg-ss-24.jpg>
-<br>Link to <a href="examples/example-starter2">code</a>
+<img src=../tree/master/web/eg-ss-24.jpg>
+<br>Link to <a href="../tree/master/examples/example-starter2">code</a>
 <br><strong>example-starter2</strong> was the second version of a yume
 menu to start yume examples.  It makes a menu with one button for each
 executable file in the current directory -- several buttons in the
@@ -248,9 +248,9 @@ environment variables.</p>
 
 <hr><LI><A name=example-starter3>
 <h3>example-starter3</h3></A>
-<img src=web/eg-ss-25.jpg>
-<br>Link to <a href="examples/example-starter3">code</a>
-<br>Link to <a href="examples/example-starter3.txt">explanatory note</a>
+<img src=../tree/master/web/eg-ss-25.jpg>
+<br>Link to <a href="../tree/master/examples/example-starter3">code</a>
+<br>Link to <a href="../tree/master/examples/example-starter3.txt">explanatory note</a>
 <br><strong>example-starter3</strong> was the third version of a yume
 menu (shown half-scale) to start yume examples.  It uses strings in
 environment variables to create its menu dynamically, making one line
@@ -275,9 +275,9 @@ of the example; and the right-hand button displays an explanatory note
 
 <hr><LI><A name=example-starter4>
 <h3>example-starter4</h3></A>
-<img src=web/eg-ss-26.jpg>
-<br>Link to <a href="examples/example-starter4">code</a>
-<br>Link to <a href="examples/example-starter4.txt">explanatory note</a>
+<img src=../tree/master/web/eg-ss-26.jpg>
+<br>Link to <a href="../tree/master/examples/example-starter4">code</a>
+<br>Link to <a href="../tree/master/examples/example-starter4.txt">explanatory note</a>
 <br><strong>example-starter4</strong> is the current version of a yume
 menu (shown half-scale) to start yume examples.  It differs
 from <strong>example-starter3</strong> in using -bw options rather
@@ -288,8 +288,8 @@ than margins and quanta, to generate buttons of more-uniform width.
 
 <hr><LI><A name=find-ls-count>
 <h3>find-ls-count : xclip-with-yume example</h3></A>
-<img src=web/eg-ss-27.jpg>
-<br>Link to <a href="examples/find-ls-count">code</a>
+<img src=../tree/master/web/eg-ss-27.jpg>
+<br>Link to <a href="../tree/master/examples/find-ls-count">code</a>
 <br><strong>find-ls-count</strong> contains a yume command with an
 example of using xclip (a unix utility) to communicate with yume.  The
 general idea is that you mouse-select some text and drop it on a yume
@@ -333,9 +333,9 @@ backslash-quoted to delay <CODE>$V</CODE> evaluation.
 
 <hr><LI><A name=lac>
 <h3>lac : C compilation aid</h3></A>
-<img src=web/eg-ss-28.jpg>
-<img src=web/eg-ss-30.jpg>
-<br>Link to <a href="examples/lac">code</a>
+<img src=../tree/master/web/eg-ss-28.jpg>
+<img src=../tree/master/web/eg-ss-30.jpg>
+<br>Link to <a href="../tree/master/examples/lac">code</a>
 <br><strong>lac</strong> contains a yume command that creates a menu
 with several commands to compile, run, or edit a C program.  By
 default, <strong>lac</strong> targets the most-recently-modified .c
@@ -425,8 +425,8 @@ act the same, using <i>fn</i> as the base name in the menu.</p>
 
 <hr><LI><A name=lacc>
 <h3>lacc : C++ compilation aid</h3></A>
-<img src=web/eg-ss-32.jpg>
-<br>Link to <a href="examples/lacc">code</a>
+<img src=../tree/master/web/eg-ss-32.jpg>
+<br>Link to <a href="../tree/master/examples/lacc">code</a>
 <br><strong>lacc</strong> uses <strong>lac</strong> to create a menu
 with several commands to compile, make, run, or edit a C++ program.
 By default, <strong>lacc</strong> targets the most-recently-modified
@@ -462,10 +462,10 @@ it with "<code>lacc xyz</code>" or with "<code>lacc xyz.cc</code>".
 
 <hr><LI><A name=lala>
 <h3>lala : Latest-Latex-file Latex aid</h3></A>
-<img src=web/eg-ss-33.jpg>
-<img src=web/eg-ss-34.jpg>
-<br>Link to <a href="examples/lala">code</a>
-<br>Link to <a href="examples/lala.txt">explanatory note</a>
+<img src=../tree/master/web/eg-ss-33.jpg>
+<img src=../tree/master/web/eg-ss-34.jpg>
+<br>Link to <a href="../tree/master/examples/lala">code</a>
+<br>Link to <a href="../tree/master/examples/lala.txt">explanatory note</a>
 <br><strong>lala</strong> contains a yume command that creates a menu
 with several commands for processing latex files.  By
 default, <strong>lala</strong> targets the most-recently-modified .tex
@@ -522,8 +522,8 @@ see topic <a href=#lacc><strong>lacc</strong>.</a>
 
 <hr><LI><A name=menu-at-var>
 <h3>menu-at-var : Variable-location-of-menu example</h3></A>
-<img src=web/eg-ss-35.jpg>
-<br>Link to <a href="examples/menu-at-var">code</a>
+<img src=../tree/master/web/eg-ss-35.jpg>
+<br>Link to <a href="../tree/master/examples/menu-at-var">code</a>
 <br><strong>menu-at-var</strong> contains a yume command that creates
 a one-button menu, near the top right corner of the screen.  The exact
 location of the button depends on the hostname, as described in text
@@ -548,8 +548,8 @@ in <a href="menu-at-var">menu-at-var code</a>.
 
 <hr><LI><A name=play-sound-delay>
 <h3>play-sound-delay : Script example that plays a sound after a delay</h3></A>
-<img src=web/eg-ss-36.jpg>
-<br>Link to <a href="examples/play-sound-delay">code</a>
+<img src=../tree/master/web/eg-ss-36.jpg>
+<br>Link to <a href="../tree/master/examples/play-sound-delay">code</a>
 <br><strong>play-sound-delay</strong> contains a yume command to
 create a menu as shown above.  When you click one of the numbered
 buttons, a sound will be played after a delay of that many seconds.
@@ -582,9 +582,9 @@ played.
 
 <hr><LI><A name=screen-save>
 <h3>screen-save :  Save screen-shots utility</h3></A>
-<img src=web/eg-ss-37.jpg>
-<br>Link to <a href="examples/screen-save">code</a>
-<br>Link to <a href="examples/screen-save.txt">explanatory note</a>
+<img src=../tree/master/web/eg-ss-37.jpg>
+<br>Link to <a href="../tree/master/examples/screen-save">code</a>
+<br>Link to <a href="../tree/master/examples/screen-save.txt">explanatory note</a>
 <br><strong>screen-save</strong> contains a yume command to create a
 menu with buttons labeled as shown above [that is, ls, ll, Show, exit,
 Import, Import window, and Import w/ frame] for saving screen-shots
@@ -617,9 +617,9 @@ own preferences.
 
 <hr><LI><A name=svn-buttons>
 <h3>svn-buttons : SVN utility aid</h3></A>
-<img src=web/eg-ss-38.jpg>
-<br>Link to <a href="examples/svn-buttons">code</a>
-<br>Link to <a href="examples/svn-buttons.txt">explanatory note</a>
+<img src=../tree/master/web/eg-ss-38.jpg>
+<br>Link to <a href="../tree/master/examples/svn-buttons">code</a>
+<br>Link to <a href="../tree/master/examples/svn-buttons.txt">explanatory note</a>
 <br><strong>svn-buttons</strong> makes a yume menu with buttons to
 execute various svn commands. 
 <p>Commands for the Subversion version control system typically have
@@ -671,9 +671,9 @@ record comments upon commit.)
 
 <hr><LI><A name=test-y-1>
 <h3>test-y-1 : Otherly-labeled "exit" button</h3></A>
-<img src=web/eg-ss-39.jpg>
-<img src=web/eg-ss-40.jpg>
-<br>Link to <a href="examples/test-y-1">code</a>
+<img src=../tree/master/web/eg-ss-39.jpg>
+<img src=../tree/master/web/eg-ss-40.jpg>
+<br>Link to <a href="../tree/master/examples/test-y-1">code</a>
 <br><strong>test-y-1</strong> contains two yume commands to create two
 nearly-equivalent menus as illustrated above.  These menus are nothing
 special but are part of an informal yume regression-test suite.
@@ -685,8 +685,8 @@ apply a label other than "exit" to an exit button.
 
 <hr><LI><A name=test-y-2>
 <h3>test-y-2 : <strong>%+</strong> metacommand</h3></A>
-<img src=web/eg-ss-41.jpg>
-<br>Link to <a href="examples/test-y-2">code</a>
+<img src=../tree/master/web/eg-ss-41.jpg>
+<br>Link to <a href="../tree/master/examples/test-y-2">code</a>
 <br><strong>test-y-2</strong> contains a yume command to create a menu
 as illustrated above.  The command string associated with the
 "<strong>d+du</strong>" button is "<strong>%+date;du .</strong>",
@@ -709,8 +709,8 @@ command string behind the other button is similar, with "<strong>df
 
 <hr><LI><A name=test-y-4>
 <h3>test-y-4 : Special-purpose xterms; <strong>%:</strong> and <strong>%-</strong> metacommands</h3></A>
-<img src=web/eg-ss-42.jpg>
-<br>Link to <a href="examples/test-y-4">code</a>
+<img src=../tree/master/web/eg-ss-42.jpg>
+<br>Link to <a href="../tree/master/examples/test-y-4">code</a>
 <br><strong>test-y-4</strong> contains a yume command to create a menu
 as illustrated above (at 3/4 scale).  The command in the top textbox
 creates an xterm, displays a three-month calendar and current date and
@@ -738,8 +738,8 @@ variable M in it, then sets M and starts a shell.
 
 <hr><LI><A name=test-y-5>
 <h3>test-y-5 : Different-colored buttons example</h3></A>
-<img src=web/eg-ss-43.jpg>
-<br>Link to <a href="examples/test-y-5">code</a>
+<img src=../tree/master/web/eg-ss-43.jpg>
+<br>Link to <a href="../tree/master/examples/test-y-5">code</a>
 <br><strong>test-y-5</strong> contains a yume command illustrating use
 of the <code>-de gtkrc</code> option switch to select a particular
 gtkrc file, and in that file, setting the colors that will be used for
@@ -795,8 +795,8 @@ The middle two lines and the last line are ordinary -bu buttons.  The
 
 <hr><LI><A name=test-y-6>
 <h3>test-y-6 : Single-, Double-, and Backslash Quoting examples</h3></A>
-<img src=web/eg-ss-44.jpg>
-<br>Link to <a href="examples/test-y-6">code</a>
+<img src=../tree/master/web/eg-ss-44.jpg>
+<br>Link to <a href="../tree/master/examples/test-y-6">code</a>
 <br><strong>test-y-6</strong> contains a yume command illustrating
 some elementary usage of double quotes, single quotes, and 
 backslash quoting.
@@ -832,9 +832,9 @@ error messages:
 
 <hr><LI><A name=um1>
 <h3>um1 : Open URL in Netscape example</h3></A>
-<img src=web/eg-ss-45.jpg>
-<br>Link to <a href="examples/um1">code</a>
-<br>Link to <a href="examples/um1.txt">explanatory note</a>
+<img src=../tree/master/web/eg-ss-45.jpg>
+<br>Link to <a href="../tree/master/examples/um1">code</a>
+<br>Link to <a href="../tree/master/examples/um1.txt">explanatory note</a>
 <br><strong>um1</strong> illustrates yume menu buttons that open
 specific URL's in Netscape.
 <hr><A href=#>Return to top</a>
@@ -843,9 +843,9 @@ specific URL's in Netscape.
 
 <hr><LI><A name=um2>
 <h3>um2 : Open URL in Firefox example</h3></A>
-<img src=web/eg-ss-46.jpg>
-<br>Link to <a href="examples/um2">code</a>
-<br>Link to <a href="examples/um2.txt">explanatory note</a>
+<img src=../tree/master/web/eg-ss-46.jpg>
+<br>Link to <a href="../tree/master/examples/um2">code</a>
+<br>Link to <a href="../tree/master/examples/um2.txt">explanatory note</a>
 <br><strong>um2</strong> illustrates yume menu buttons that open
 specific URL's in Firefox.
 <hr><A href=#>Return to top</a>
@@ -853,10 +853,10 @@ specific URL's in Firefox.
 
 <hr><LI><A name=um3>
 <h3>um3 : xterm cal -3, cdplay, eject examples</h3></A>
-<img src=web/eg-ss-47.jpg>
-<img src=web/eg-ss-48.jpg>
-<br>Link to <a href="examples/um3">code</a>
-<br>Link to <a href="examples/um3.txt">explanatory note</a>
+<img src=../tree/master/web/eg-ss-47.jpg>
+<img src=../tree/master/web/eg-ss-48.jpg>
+<br>Link to <a href="../tree/master/examples/um3">code</a>
+<br>Link to <a href="../tree/master/examples/um3.txt">explanatory note</a>
 <br><strong>um3</strong> illustrates yume menu buttons that display a
 three-month calendar in large print (the screenshot is shown
 half-scale), and that start cdplay or eject disk from /dev/cdrom.
@@ -869,9 +869,9 @@ half-scale), and that start cdplay or eject disk from /dev/cdrom.
 
 <hr><LI><A name=um4>
 <h3>um4 : xclip + firefox examples</h3></A>
-<img src=web/eg-ss-49.jpg>
-<br>Link to <a href="examples/um4">code</a>
-<br>Link to <a href="examples/um4.txt">explanatory note</a>
+<img src=../tree/master/web/eg-ss-49.jpg>
+<br>Link to <a href="../tree/master/examples/um4">code</a>
+<br>Link to <a href="../tree/master/examples/um4.txt">explanatory note</a>
 <br><strong>um4</strong> illustrates use of xclip for opening
 clipped URL's or auction numbers.  That is, if you drop a URL string
 on the middle button, the button's command sequence will get the
@@ -889,9 +889,9 @@ open that auction's webpage in Firefox.
 
 <hr><LI><A name=um5>
 <h3>um5 : H:M:S, dc, and factor examples</h3></A>
-<img src=web/eg-ss-50.jpg>
-<br>Link to <a href="examples/um5">code</a>
-<br>Link to <a href="examples/um5.txt">explanatory note</a>
+<img src=../tree/master/web/eg-ss-50.jpg>
+<br>Link to <a href="../tree/master/examples/um5">code</a>
+<br>Link to <a href="../tree/master/examples/um5.txt">explanatory note</a>
 <br><strong>um5</strong> illustrates use of xclip together with dc and
 factor for simple computations on selected numbers.
  
@@ -929,9 +929,9 @@ result, 200.0.  And so forth.
 
 <hr><LI><A name=um6>
 <h3>um6 : xclip + host, whois, dig example</h3></A>
-<img src=web/eg-ss-51.jpg>
-<br>Link to <a href="examples/um6">code</a>
-<br>Link to <a href="examples/um6.txt">explanatory note</a>
+<img src=../tree/master/web/eg-ss-51.jpg>
+<br>Link to <a href="../tree/master/examples/um6">code</a>
+<br>Link to <a href="../tree/master/examples/um6.txt">explanatory note</a>
 <br><strong>um6</strong> illustrates use of xclip together with host,
 whois, and dig.
 <p> Per <a href="um6.txt"> note</a>: "When you drop an IP number or
@@ -946,9 +946,9 @@ whois, and dig.
 
 <hr><LI><A name=url-and-misc>
 <h3>url-and-misc : um1-um6 composite example</h3></A>
-<img src=web/eg-ss-52.jpg>
-<br>Link to <a href="examples/url-and-misc">code</a>
-<br>Link to <a href="examples/url-and-misc.txt">explanatory note</a>
+<img src=../tree/master/web/eg-ss-52.jpg>
+<br>Link to <a href="../tree/master/examples/url-and-misc">code</a>
+<br>Link to <a href="../tree/master/examples/url-and-misc.txt">explanatory note</a>
 <br>Per <a href="url-and-misc.txt"> note</a>: "<strong>url-and-misc</strong>  contains several commands, to illustrate that a wide
 variety of operations can be included in a single menu.
 
@@ -969,8 +969,8 @@ separate files, um1 ... um6, with a Note file for each."
 <hr><LI><A name=wordexp-vals>
 <h3>wordexp-vals :  Shell Special
  Parameter expressions example</h3></A>
-<img src=web/eg-ss-53.jpg>
-<br>Link to <a href="examples/wordexp-vals">code</a>
+<img src=../tree/master/web/eg-ss-53.jpg>
+<br>Link to <a href="../tree/master/examples/wordexp-vals">code</a>
 <p><strong>wordexp-vals</strong> illustrates use of shell Special
  Parameter expressions $@, $*, $#, $?, $-, $$, $!, and $0 with yume.
  If your menus do not use any of these expressions, this example will
@@ -1028,8 +1028,8 @@ separate files, um1 ... um6, with a Note file for each."
 
 <hr><LI><A name=xterms-w-sh>
 <h3>xterms-w-sh : More meta-mode examples</h3></A>
-<img src=web/eg-ss-54.jpg>
-<br>Link to <a href="examples/xterms-w-sh">code</a>
+<img src=../tree/master/web/eg-ss-54.jpg>
+<br>Link to <a href="../tree/master/examples/xterms-w-sh">code</a>
 <p>The menu presented by <strong>xterms-w-sh</strong> contains
 <code>do:</code> blocks with commands like those shown
 in <A href=#test-y-4>test-y-4</a>.  Some differences between these
@@ -1057,9 +1057,9 @@ examples are:
 
 <hr><LI><A name=yume-examples>
 <h3>yume-examples :  Small menu to start example-starter4</h3></A>
-<img src=web/eg-ss-55.jpg>
-<br>Link to <a href="examples/yume-examples">code</a>
-<br>Link to <a href="examples/yume-examples.txt">explanatory note</a>
+<img src=../tree/master/web/eg-ss-55.jpg>
+<br>Link to <a href="../tree/master/examples/yume-examples">code</a>
+<br>Link to <a href="../tree/master/examples/yume-examples.txt">explanatory note</a>
 <br><strong>yume-examples</strong> makes a yume menu with an exit
 button and a button labeled "Show list of yume examples" -- a button
 that runs <A href=#example-starter4>example-starter4</a>.
