@@ -103,9 +103,9 @@ u.  File u can be displayed via the "cat u to stderr" button.
 
 <hr><LI><A name=button-widths>
 <h3>button-widths :  Control of relative-widths example</h3></A>
-<img src=../blob/master/web/eg-ss-11.jpg>
-<img src=../blob/master/web/eg-ss-12.jpg>
-<img src=../blob/master/web/eg-ss-13.jpg>
+<img src="../blob/master/web/eg-ss-11.jpg">
+<img src="../blob/master/web/eg-ss-12.jpg">
+<img src="../blob/master/web/eg-ss-13.jpg">
 [["../blob/master/web/eg-ss-11.jpg"|eg-ss-11]]
 [["../blob/master/web/eg-ss-12.jpg"|eg-ss-12]]
 [["../blob/master/web/eg-ss-13.jpg"|eg-ss-13]]
