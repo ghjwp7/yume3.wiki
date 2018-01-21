@@ -15,9 +15,7 @@ free to contribute them for inclusion in the **examples/** directory.
 Send email to yume at pat7.com. Subject must begin with the word
 **yume**.
 
-The following
->!links take you to the indicated
-  is a list of
+The following local links [were supposed to] take you to the indicated
 sections within this document.
 
 -   [**abc-def-ghi** example](#abc-def-ghi) (Output Redirection)
