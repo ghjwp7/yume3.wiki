@@ -223,9 +223,12 @@ usual X Window System form, with general form
 **-at** WIDTHxHEIGHT+XOFF+YOFF where each of the capitalized terms is a
 number of pixels; and XOFF, YOFF can be positive or negative. Some
 examples follow. **\
- yume -at 99x99-44-33 -ex yume -ex -at 99x99-44-33** Either of those
-produces a 1-button box, labeled exit, near the lower right corner of
-display.
+
+    yume -at 99x99-44-33 -ex
+    yume -ex -at 99x99-44-33
+
+Either of those produces a 1-button box, labeled exit, near the lower
+right corner of display.
 
 If the parameters to yume do not include an **-at** option, the
 menu-window size will depend on sizes of labels and commands, and it
