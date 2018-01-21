@@ -15,8 +15,10 @@ free to contribute them for inclusion in the **examples/** directory.
 Send email to yume at pat7.com. Subject must begin with the word
 **yume**.
 
-The following <so>links take you to the indicated</so> lists sections
-within this document.
+The following
+>!links take you to the indicated
+  is a list of
+sections within this document.
 
 -   [**abc-def-ghi** example](#abc-def-ghi) (Output Redirection)
 -   [**button-widths** example](#button-widths) (Relative button-widths)
