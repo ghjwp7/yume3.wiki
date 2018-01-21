@@ -1,6 +1,10 @@
 Screen shots for yume3 (yume) easy custom menus program
 =======================================================
 
+[Sun Jan 21 11:27:04 MST 2018: Images, links to code, and links to
+explanatory notes are working ok in this version; but local links not
+yet, due to markdown missing anchors]
+
 The yume distribution provides an **examples/** directory that contains
 a few dozen examples of yume usage. This web page lists most of those
 examples, via screen shots, brief explanations, and links to example
@@ -11,8 +15,8 @@ free to contribute them for inclusion in the **examples/** directory.
 Send email to yume at pat7.com. Subject must begin with the word
 **yume**.
 
-The following links take you to the indicated sections within this
-document.
+The following <so>links take you to the indicated</so> lists sections
+within this document.
 
 -   [**abc-def-ghi** example](#abc-def-ghi) (Output Redirection)
 -   [**button-widths** example](#button-widths) (Relative button-widths)
