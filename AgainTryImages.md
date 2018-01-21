@@ -8,8 +8,8 @@ Trying out different image-link markups -- Trial links for button-widths script
 [eg-picture](../blob/master/web/eg-ss-13.jpg)
 
 `![caption](url) form`  
-![eg-picture](img/eg-ss-11.jpg)
-![eg-picture](../blob/master/web/eg-ss-13.jpg)
+![eg-picture-11](img/eg-ss-11.jpg)
+![eg-picture-13](img/eg-ss-13.jpg)
 
 `![caption][refnum] form`  
 ![eg-picture][12]   ![eg-picture][13]
