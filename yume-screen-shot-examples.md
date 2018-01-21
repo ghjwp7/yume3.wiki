@@ -64,7 +64,7 @@ Example screen shots and brief explanations
 
 -   ### abc-def-ghi : Redirection example
 
-    ![](../blob/master/web/eg-ss-10.jpg) \
+    ![eg-picture-10](img/eg-ss-10.jpg) \
     Link to [code](../blob/master/examples/abc-def-ghi) \
     **abc-def-ghi** contains a yume command of the form "yume ... \> t",
     which causes standard output from yume and its abc and def
@@ -83,13 +83,10 @@ Example screen shots and brief explanations
 
 -   ### button-widths : Control of relative-widths example
 
-    ![eg-picture](../blob/master/web/eg-ss-11.jpg)
-    ![eg-picture](../blob/master/web/eg-ss-12.jpg)
-    ![eg-picture](../blob/master/web/eg-ss-13.jpg)
-    [[../blob/master/web/eg-ss-11.jpg]]
-    [[../blob/master/web/eg-ss-12.jpg]]
-    [[../blob/master/web/eg-ss-13.jpg]] \
-    Link to [code](../blob/master/examples/button-widths) \
+    ![eg-picture-11](img/eg-ss-11.jpg)
+    ![eg-picture-12](img/eg-ss-12.jpg)
+    ![eg-picture-13](img/eg-ss-13.jpg)
+    Link to [code](../blob/master/examples/button-widths)
     **button-widths** contains three yume commands illustrating the -bw
     (button widths) switch without a -at switch. The generated menus are
     shown above (at 2/3 scale), within frames that show their window
@@ -110,10 +107,10 @@ Example screen shots and brief explanations
 
 -   ### bw-and-quanta : -at, -bw, -de, and -in examples
 
-    ![eg-picture](../blob/master/web/eg-ss-14.jpg)
-    ![eg-picture](../blob/master/web/eg-ss-15.jpg)
-    ![eg-picture](../blob/master/web/eg-ss-16.jpg)
-    ![eg-picture](../blob/master/web/eg-ss-17.jpg) \
+    ![eg-picture-14](img/eg-ss-14.jpg)
+    ![eg-picture-15](img/eg-ss-15.jpg)
+    ![eg-picture-16](img/eg-ss-16.jpg)
+    ![eg-picture-17](img/eg-ss-17.jpg) \
     Link to [code](../blob/master/examples/bw-and-quanta) \
     Link to [explanatory
     note](../blob/master/examples/bw-and-quanta.txt) \
@@ -139,7 +136,7 @@ Example screen shots and brief explanations
 
 -   ### calc-wrap : -iv example
 
-    ![eg-picture](../blob/master/web/eg-ss-18.jpg) \
+    ![eg-picture-](img/eg-ss-18.jpg) \
     Link to [code](../blob/master/examples/calc-wrap) \
     Link to [explanatory note](../blob/master/examples/calc-wrap.txt) \
     **calc-wrap** contains a yume command illustrating use of -iv fields
@@ -155,8 +152,8 @@ Example screen shots and brief explanations
 
 -   ### calc-wrap2 : -at and -bw examples
 
-    ![eg-picture](../blob/master/web/eg-ss-19.jpg)
-    ![eg-picture](../blob/master/web/eg-ss-20.jpg) \
+    ![eg-picture-](img/eg-ss-19.jpg)
+    ![eg-picture-](img/eg-ss-20.jpg) \
     Link to [code](../blob/master/examples/calc-wrap2) \
     Link to [explanatory note](../blob/master/examples/calc-wrap2.txt) \
     **calc-wrap2** demonstrates several -bw (button-width) settings.
@@ -173,7 +170,7 @@ Example screen shots and brief explanations
 
 -   ### date-of-file : Meta-mode-controls example
 
-    ![eg-picture](../blob/master/web/eg-ss-21.jpg) \
+    ![eg-picture-](img/eg-ss-21.jpg) \
     Link to [code](../blob/master/examples/date-of-file) \
     Link to [explanatory note](../blob/master/examples/date-of-file.txt)
 
@@ -215,7 +212,7 @@ Example screen shots and brief explanations
 
 -   ### example-starter1
 
-    ![eg-picture](../blob/master/web/eg-ss-22.jpg) \
+    ![eg-picture-](img/eg-ss-22.jpg) \
     Link to [code](../blob/master/examples/example-starter1) \
     **example-starter1** was an early version of a yume menu to start
     yume examples. It has a fixed list of buttons. It is an example of a
@@ -228,7 +225,7 @@ Example screen shots and brief explanations
 -   ### example-starter2
 
     [Image shown half-scale and truncated for brevity]
-    ![eg-picture](../blob/master/web/eg-ss-24.jpg) \
+    ![eg-picture-](img/eg-ss-24.jpg) \
     Link to [code](../blob/master/examples/example-starter2) \
     **example-starter2** was the second version of a yume menu to start
     yume examples. It makes a menu with one button for each executable
@@ -246,7 +243,7 @@ Example screen shots and brief explanations
 
 -   ### example-starter3
 
-    ![eg-picture](../blob/master/web/eg-ss-25.jpg) \
+    ![eg-picture-](img/eg-ss-25.jpg) \
     Link to [code](../blob/master/examples/example-starter3) \
     Link to [explanatory
     note](../blob/master/examples/example-starter3.txt) \
@@ -276,7 +273,7 @@ Example screen shots and brief explanations
 
 -   ### example-starter4
 
-    ![eg-picture](../blob/master/web/eg-ss-26.jpg) \
+    ![eg-picture-](img/eg-ss-26.jpg) \
     Link to [code](../blob/master/examples/example-starter4) \
     Link to [explanatory
     note](../blob/master/examples/example-starter4.txt) \
@@ -291,7 +288,7 @@ Example screen shots and brief explanations
 
 -   ### find-ls-count : xclip-with-yume example
 
-    ![eg-picture](../blob/master/web/eg-ss-27.jpg) \
+    ![eg-picture-](img/eg-ss-27.jpg) \
     Link to [code](../blob/master/examples/find-ls-count) \
     **find-ls-count** contains a yume command with an example of using
     xclip (a unix utility) to communicate with yume. The general idea is
@@ -337,8 +334,8 @@ Example screen shots and brief explanations
 
 -   ### lac : C compilation aid
 
-    ![eg-picture](../blob/master/web/eg-ss-28.jpg)
-    ![eg-picture](../blob/master/web/eg-ss-30.jpg) \
+    ![eg-picture-](img/eg-ss-28.jpg)
+    ![eg-picture-](img/eg-ss-30.jpg) \
     Link to [code](../blob/master/examples/lac) \
     **lac** contains a yume command that creates a menu with several
     commands to compile, run, or edit a C program. By default, **lac**
@@ -416,7 +413,7 @@ Example screen shots and brief explanations
 
 -   ### lacc : C++ compilation aid
 
-    ![eg-picture](../blob/master/web/eg-ss-32.jpg) \
+    ![eg-picture-](img/eg-ss-32.jpg) \
     Link to [code](../blob/master/examples/lacc) \
     **lacc** uses **lac** to create a menu with several commands to
     compile, make, run, or edit a C++ program. By default, **lacc**
@@ -454,8 +451,8 @@ Example screen shots and brief explanations
 
 -   ### lala : Latest-Latex-file Latex aid
 
-    ![eg-picture](../blob/master/web/eg-ss-33.jpg)
-    ![eg-picture](../blob/master/web/eg-ss-34.jpg) \
+    ![eg-picture-](img/eg-ss-33.jpg)
+    ![eg-picture-](img/eg-ss-34.jpg) \
     Link to [code](../blob/master/examples/lala) \
     Link to [explanatory note](../blob/master/examples/lala.txt) \
     **lala** contains a yume command that creates a menu with several
@@ -505,7 +502,7 @@ Example screen shots and brief explanations
 
 -   ### menu-at-var : Variable-location-of-menu example
 
-    ![eg-picture](../blob/master/web/eg-ss-35.jpg) \
+    ![eg-picture-](img/eg-ss-35.jpg) \
     Link to [code](../blob/master/examples/menu-at-var) \
     **menu-at-var** contains a yume command that creates a one-button
     menu, near the top right corner of the screen. The exact location of
@@ -532,7 +529,7 @@ Example screen shots and brief explanations
 
 -   ### play-sound-delay : Script example that plays a sound after a delay
 
-    ![eg-picture](../blob/master/web/eg-ss-36.jpg) \
+    ![eg-picture-](img/eg-ss-36.jpg) \
     Link to [code](../blob/master/examples/play-sound-delay) \
     **play-sound-delay** contains a yume command to create a menu as
     shown above. When you click one of the numbered buttons, a sound
@@ -563,7 +560,7 @@ Example screen shots and brief explanations
 
 -   ### screen-save : Save screen-shots utility
 
-    ![eg-picture](../blob/master/web/eg-ss-37.jpg) \
+    ![eg-picture-](img/eg-ss-37.jpg) \
     Link to [code](../blob/master/examples/screen-save) \
     Link to [explanatory note](../blob/master/examples/screen-save.txt)
     \
@@ -595,7 +592,7 @@ Example screen shots and brief explanations
 
 -   ### svn-buttons : SVN utility aid
 
-    ![eg-picture](../blob/master/web/eg-ss-38.jpg) \
+    ![eg-picture-](img/eg-ss-38.jpg) \
     Link to [code](../blob/master/examples/svn-buttons) \
     Link to [explanatory note](../blob/master/examples/svn-buttons.txt)
     \
@@ -654,8 +651,8 @@ Example screen shots and brief explanations
 
 -   ### test-y-1 : Otherly-labeled "exit" button
 
-    ![eg-picture](../blob/master/web/eg-ss-39.jpg)
-    ![eg-picture](../blob/master/web/eg-ss-40.jpg) \
+    ![eg-picture-](img/eg-ss-39.jpg)
+    ![eg-picture-](img/eg-ss-40.jpg) \
     Link to [code](../blob/master/examples/test-y-1) \
     **test-y-1** contains two yume commands to create two
     nearly-equivalent menus as illustrated above. These menus are
@@ -671,7 +668,7 @@ Example screen shots and brief explanations
 
 -   ### test-y-2 : **%+** metacommand
 
-    ![eg-picture](../blob/master/web/eg-ss-41.jpg) \
+    ![eg-picture-](img/eg-ss-41.jpg) \
     Link to [code](../blob/master/examples/test-y-2) \
     **test-y-2** contains a yume command to create a menu as illustrated
     above. The command string associated with the "**d+du**" button is
@@ -691,7 +688,7 @@ Example screen shots and brief explanations
 
 -   ### test-y-4 : Special-purpose xterms; **%:** and **%-** metacommands
 
-    ![eg-picture](../blob/master/web/eg-ss-42.jpg) \
+    ![eg-picture-](img/eg-ss-42.jpg) \
     Link to [code](../blob/master/examples/test-y-4) \
     **test-y-4** contains a yume command to create a menu as illustrated
     above (at 3/4 scale). The command in the top textbox creates an
@@ -718,7 +715,7 @@ Example screen shots and brief explanations
 
 -   ### test-y-5 : Different-colored buttons example
 
-    ![eg-picture](../blob/master/web/eg-ss-43.jpg) \
+    ![eg-picture-](img/eg-ss-43.jpg) \
     Link to [code](../blob/master/examples/test-y-5) \
     **test-y-5** contains a yume command illustrating use of the
     `-de gtkrc` option switch to select a particular gtkrc file, and in
@@ -770,7 +767,7 @@ Example screen shots and brief explanations
 
 -   ### test-y-6 : Single-, Double-, and Backslash Quoting examples
 
-    ![eg-picture](../blob/master/web/eg-ss-44.jpg) \
+    ![eg-picture-](img/eg-ss-44.jpg) \
     Link to [code](../blob/master/examples/test-y-6) \
     **test-y-6** contains a yume command illustrating some elementary
     usage of double quotes, single quotes, and backslash quoting.
@@ -805,7 +802,7 @@ Example screen shots and brief explanations
 
 -   ### um1 : Open URL in Netscape example
 
-    ![eg-picture](../blob/master/web/eg-ss-45.jpg) \
+    ![eg-picture-](img/eg-ss-45.jpg) \
     Link to [code](../blob/master/examples/um1) \
     Link to [explanatory note](../blob/master/examples/um1.txt) \
     **um1** illustrates yume menu buttons that open specific URL's in
@@ -817,7 +814,7 @@ Example screen shots and brief explanations
 
 -   ### um2 : Open URL in Firefox example
 
-    ![eg-picture](../blob/master/web/eg-ss-46.jpg) \
+    ![eg-picture-](img/eg-ss-46.jpg) \
     Link to [code](../blob/master/examples/um2) \
     Link to [explanatory note](../blob/master/examples/um2.txt) \
     **um2** illustrates yume menu buttons that open specific URL's in
@@ -829,8 +826,8 @@ Example screen shots and brief explanations
 
 -   ### um3 : xterm cal -3, cdplay, eject examples
 
-    ![eg-picture](../blob/master/web/eg-ss-47.jpg)
-    ![eg-picture](../blob/master/web/eg-ss-48.jpg) \
+    ![eg-picture-](img/eg-ss-47.jpg)
+    ![eg-picture-](img/eg-ss-48.jpg) \
     Link to [code](../blob/master/examples/um3) \
     Link to [explanatory note](../blob/master/examples/um3.txt) \
     **um3** illustrates yume menu buttons that display a three-month
@@ -846,7 +843,7 @@ Example screen shots and brief explanations
 
 -   ### um4 : xclip + firefox examples
 
-    ![eg-picture](../blob/master/web/eg-ss-49.jpg) \
+    ![eg-picture-](img/eg-ss-49.jpg) \
     Link to [code](../blob/master/examples/um4) \
     Link to [explanatory note](../blob/master/examples/um4.txt) \
     **um4** illustrates use of xclip for opening clipped URL's or
@@ -866,7 +863,7 @@ Example screen shots and brief explanations
 
 -   ### um5 : H:M:S, dc, and factor examples
 
-    ![eg-picture](../blob/master/web/eg-ss-50.jpg) \
+    ![eg-picture-](img/eg-ss-50.jpg) \
     Link to [code](../blob/master/examples/um5) \
     Link to [explanatory note](../blob/master/examples/um5.txt) \
     **um5** illustrates use of xclip together with dc and factor for
@@ -913,7 +910,7 @@ Example screen shots and brief explanations
 
 -   ### um6 : xclip + host, whois, dig example
 
-    ![eg-picture](../blob/master/web/eg-ss-51.jpg) \
+    ![eg-picture-](img/eg-ss-51.jpg) \
     Link to [code](../blob/master/examples/um6) \
     Link to [explanatory note](../blob/master/examples/um6.txt) \
     **um6** illustrates use of xclip together with host, whois, and dig.
@@ -931,7 +928,7 @@ Example screen shots and brief explanations
 
 -   ### url-and-misc : um1-um6 composite example
 
-    ![eg-picture](../blob/master/web/eg-ss-52.jpg) \
+    ![eg-picture-](img/eg-ss-52.jpg) \
     Link to [code](../blob/master/examples/url-and-misc) \
     Link to [explanatory note](../blob/master/examples/url-and-misc.txt)
     \
@@ -958,7 +955,7 @@ Example screen shots and brief explanations
 
 -   ### wordexp-vals : Shell Special Parameter expressions example
 
-    ![eg-picture](../blob/master/web/eg-ss-53.jpg) \
+    ![eg-picture-](img/eg-ss-53.jpg) \
     Link to [code](../blob/master/examples/wordexp-vals)
 
     **wordexp-vals** illustrates use of shell Special Parameter
@@ -1019,7 +1016,7 @@ Example screen shots and brief explanations
 
 -   ### xterms-w-sh : More meta-mode examples
 
-    ![eg-picture](../blob/master/web/eg-ss-54.jpg) \
+    ![eg-picture-](img/eg-ss-54.jpg) \
     Link to [code](../blob/master/examples/xterms-w-sh)
 
     The menu presented by **xterms-w-sh** contains `do:` blocks with
@@ -1047,7 +1044,7 @@ Example screen shots and brief explanations
 
 -   ### yume-examples : Small menu to start example-starter4
 
-    ![eg-picture](../blob/master/web/eg-ss-55.jpg) \
+    ![eg-picture-](img/eg-ss-55.jpg) \
     Link to [code](../blob/master/examples/yume-examples) \
     Link to [explanatory
     note](../blob/master/examples/yume-examples.txt) \
