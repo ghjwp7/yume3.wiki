@@ -1,27 +1,27 @@
 yume {align="center"}
 ====
 
-[NAME](file:///tmp/hman0gOgZF/yume.html#NAME)\
- [SYNOPSIS](file:///tmp/hman0gOgZF/yume.html#SYNOPSIS)\
- [DESCRIPTION](file:///tmp/hman0gOgZF/yume.html#DESCRIPTION)\
+[NAME](#NAME)\
+ [SYNOPSIS](#SYNOPSIS)\
+ [DESCRIPTION](#DESCRIPTION)\
  [SYNOPSIS,
-continued](file:///tmp/hman0gOgZF/yume.html#SYNOPSIS,%20continued)\
+continued](#SYNOPSIS,%20continued)\
  [DESCRIPTION,
-continued](file:///tmp/hman0gOgZF/yume.html#DESCRIPTION,%20continued)\
- [OPTIONS](file:///tmp/hman0gOgZF/yume.html#OPTIONS)\
- [EXAMPLES](file:///tmp/hman0gOgZF/yume.html#EXAMPLES)\
+continued](#DESCRIPTION,%20continued)\
+ [OPTIONS](#OPTIONS)\
+ [EXAMPLES](#EXAMPLES)\
  [COMMENTS: Regarding
-’Commands’](file:///tmp/hman0gOgZF/yume.html#COMMENTS:%20Regarding%20%E2%80%99Commands%E2%80%99)\
+’Commands’](#COMMENTS:%20Regarding%20%E2%80%99Commands%E2%80%99)\
  [COMMENTS: Meta-mode
-’Commands’](file:///tmp/hman0gOgZF/yume.html#COMMENTS:%20Meta-mode%20%E2%80%99Commands%E2%80%99)\
+’Commands’](#COMMENTS:%20Meta-mode%20%E2%80%99Commands%E2%80%99)\
  [DIAGNOSTICS, WARNINGS,
-CAVEATS](file:///tmp/hman0gOgZF/yume.html#DIAGNOSTICS,%20WARNINGS,%20CAVEATS)\
- [HISTORY](file:///tmp/hman0gOgZF/yume.html#HISTORY)\
- [FILES](file:///tmp/hman0gOgZF/yume.html#FILES)\
- [ENVIRONMENT](file:///tmp/hman0gOgZF/yume.html#ENVIRONMENT)\
- [BUGS](file:///tmp/hman0gOgZF/yume.html#BUGS)\
- [AUTHOR](file:///tmp/hman0gOgZF/yume.html#AUTHOR)\
- [SEE ALSO](file:///tmp/hman0gOgZF/yume.html#SEE%20ALSO)\
+CAVEATS](#DIAGNOSTICS,%20WARNINGS,%20CAVEATS)\
+ [HISTORY](#HISTORY)\
+ [FILES](#FILES)\
+ [ENVIRONMENT](#ENVIRONMENT)\
+ [BUGS](#BUGS)\
+ [AUTHOR](#AUTHOR)\
+ [SEE ALSO](#SEE%20ALSO)\
 
 * * * * *
 
@@ -94,12 +94,9 @@ initially do commands c1, c2 ...
 
 Creates do-groups in one-line form, that do commands c1, c2 ...
 
-+----------------+----------------+----------------+----------------+----------------+
-|                | **-ex**        |                | Creates an     |                |
-|                |                |                | exit button in |                |
-|                |                |                | current row of |                |
-|                |                |                | buttons        |                |
-+----------------+----------------+----------------+----------------+----------------+
+**-ex**
+
+Creates an exit button in current row of buttons
 
 **-in** file
 
@@ -142,29 +139,14 @@ Specifies window-name for the menu window
 
 Aliases for all the other options
 
-+--------------------+--------------------+--------------------+--------------------+
-|                    | **-Y**\<d\>        |                    | Set debug options. |
-|                    |                    |                    | Eg, if *S* is a    |
-|                    |                    |                    | set of yume        |
-|                    |                    |                    | options, the       |
-|                    |                    |                    | command            |
-|                    |                    |                    | **yume -Y7 ***S ** |
-|                    |                    |                    | *-Y8**             |
-|                    |                    |                    | will display       |
-|                    |                    |                    | options as yume    |
-|                    |                    |                    | processes them and |
-|                    |                    |                    | builds a menu      |
-|                    |                    |                    | form, and will     |
-|                    |                    |                    | display commands   |
-|                    |                    |                    | as they are        |
-|                    |                    |                    | executed. Note,    |
-|                    |                    |                    | except for         |
-|                    |                    |                    | accepting larger   |
-|                    |                    |                    | numbers,           |
-|                    |                    |                    | **-de ShowMode:**n |
-|                    |                    |                    | is a synonym for   |
-|                    |                    |                    | **-Y**n.           |
-+--------------------+--------------------+--------------------+--------------------+
+**-Y**\<d\>
+
+Set debug options. Eg, if S is a set of yume options, the command yume
+-Y7 S -Y8 will display options as yume processes them and builds a
+menu form, and will display commands as they are executed.  Note,
+except for accepting larger numbers, -de ShowMode:n is a synonym for
+-Yn.
+
 
 DESCRIPTION, continued
 ----------------------
@@ -284,11 +266,7 @@ This option is not implemented in current release of yume3. It is
 reserved for future use. It will specify button options applicable to
 subsequent buttons.
 
-+----------------+----------------+----------------+----------------+----------------+
-|                | **-bu**        |                | Select Button  |                |
-|                |                |                | Mode and start |                |
-|                |                |                | a new row.     |                |
-+----------------+----------------+----------------+----------------+----------------+
+**-bu**  Select Button Mode and start a new row.
 
 Commands and switches following a **-bu** (up until another **-bu** or a
 **-do** appears) will form one row of the menu. For each command after a
@@ -358,56 +336,21 @@ parameter-required switch, **-at**, **-bd**, **-bw**, **-de**, **-in**,
 when the user desires. Yume has several switches that store commands for
 user-controlled execution: **-bu**, **-dl**, **-do**, and **-iv**.
 
-+--------------------+--------------------+--------------------+--------------------+
-|                    | •                  |                    | In **-bu** mode,   |
-|                    |                    |                    | the command is     |
-|                    |                    |                    | represented in the |
-|                    |                    |                    | displayed menu by  |
-|                    |                    |                    | a labeled button;  |
-|                    |                    |                    | the command will   |
-|                    |                    |                    | be performed when  |
-|                    |                    |                    | the user clicks    |
-|                    |                    |                    | the button.        |
-+--------------------+--------------------+--------------------+--------------------+
-|                    | •                  |                    | In **-dl** or      |
-|                    |                    |                    | **-do** mode, the  |
-|                    |                    |                    | command is         |
-|                    |                    |                    | represented in the |
-|                    |                    |                    | menu by a do:      |
-|                    |                    |                    | item, as mentioned |
-|                    |                    |                    | above. It will be  |
-|                    |                    |                    | performed when the |
-|                    |                    |                    | user clicks the    |
-|                    |                    |                    | Do: button, or (if |
-|                    |                    |                    | EE-enabled is on)  |
-|                    |                    |                    | when the user      |
-|                    |                    |                    | moves the mouse    |
-|                    |                    |                    | onto the Do:       |
-|                    |                    |                    | button.            |
-+--------------------+--------------------+--------------------+--------------------+
-|                    | •                  |                    | The command for an |
-|                    |                    |                    | **-iv** option     |
-|                    |                    |                    | will be performed  |
-|                    |                    |                    | when the user      |
-|                    |                    |                    | clicks the labeled |
-|                    |                    |                    | button next to a   |
-|                    |                    |                    | value-edit-box in  |
-|                    |                    |                    | the displayed      |
-|                    |                    |                    | menu. By default,  |
-|                    |                    |                    | the command        |
-|                    |                    |                    | associated with an |
-|                    |                    |                    | **-iv** button is  |
-|                    |                    |                    | "true",            |
-|                    |                    |                    | effectively a      |
-|                    |                    |                    | no-operation       |
-|                    |                    |                    | command. To        |
-|                    |                    |                    | associate a real   |
-|                    |                    |                    | command with an    |
-|                    |                    |                    | **-iv** button,    |
-|                    |                    |                    | use the            |
-+--------------------+--------------------+--------------------+--------------------+
+• In -bu mode, the command is represented in the displayed menu by a
+ labeled button; the command will be performed when the user clicks
+ the button.
 
-**-la shellCommand -la buttonLabel -la shellVar -iv initialVal** format
+• In -dl or -do mode, the command is represented in the menu by a do:
+ item, as mentioned above.  It will be performed when the user clicks
+ the Do: button, or (if EE-enabled is on) when the user moves the
+ mouse onto the Do: button.
+
+• The command for an -iv option will be performed when the user clicks
+the labeled button next to a value-edit-box in the displayed menu.  By
+default, the command associated with an -iv button is "true",
+effectively a no-operation command.  To associate a real command with
+an -iv button, use the  
+    `**-la shellCommand -la buttonLabel -la shellVar -iv initialVal** format`  
 described in the **-la** section.
 
 In all modes, command lists are executed the same way. Usually this way
@@ -665,19 +608,11 @@ that is created by program yume3-init when yume is built.
 In yume2, recognized constant values for setting BuDef were BuFix,
 BuHid, and BuVar, which are not recognized in yume3.
 
-+--------------------+--------------------+--------------------+--------------------+
-|                    | **-dl**            |                    | Turn on **-dl**    |
-|                    |                    |                    | mode for following |
-|                    |                    |                    | commands. That is, |
-|                    |                    |                    | commands among the |
-|                    |                    |                    | following          |
-|                    |                    |                    | parameters will be |
-|                    |                    |                    | put into **-dl**   |
-|                    |                    |                    | items, until a     |
-|                    |                    |                    | **-bu**, **-do**,  |
-|                    |                    |                    | **-ex**, or        |
-|                    |                    |                    | **-iv** appears.   |
-+--------------------+--------------------+--------------------+--------------------+
+**-dl**
+
+Turn on **-dl** mode for following commands.  That is, commands among
+subsequent parameters will be put into -dl items, until a -bu, -do,
+-ex, or -iv appears.
 
 Briefly, **-dl** items are treated much like **-do** items, except are
 embedded within a button row, instead of taking two rows as **-do**
@@ -703,25 +638,13 @@ it won’t. For example,
 third and fourth rows are a **-do** item for command c3, and the fifth
 row contains an exit button and a **-dl** item for c4.
 
-+--------------------+--------------------+--------------------+--------------------+
-|                    | **-do**            |                    | Start a new row in |
-|                    |                    |                    | the menu and turn  |
-|                    |                    |                    | on do: mode for    |
-|                    |                    |                    | following          |
-|                    |                    |                    | commands. That is, |
-|                    |                    |                    | commands among the |
-|                    |                    |                    | parameters after   |
-|                    |                    |                    | **-do** will be    |
-|                    |                    |                    | put into do:       |
-|                    |                    |                    | items, until a     |
-|                    |                    |                    | **-bu**, **-dl**,  |
-|                    |                    |                    | **-ex**, or        |
-|                    |                    |                    | **-iv** appears.   |
-|                    |                    |                    | By default, yume   |
-|                    |                    |                    | is in do: mode     |
-|                    |                    |                    | when it begins     |
-|                    |                    |                    | parameter parsing. |
-+--------------------+--------------------+--------------------+--------------------+
+
+**-do**
+
+Start a new row in the menu and turn on do: mode for following
+commands.  That is, commands among the parameters after -do will be
+put into do: items, until a -bu, -dl, -ex, or -iv appears.  By
+default, yume is in do: mode when it begins parameter parsing.
 
 The general idea of the **-do** switch is that commands and switches
 following it, up until a **-bu**, **-dl**, **-ex**, or **-iv** appears,
@@ -737,13 +660,11 @@ a menu with 6 rows:
 click do: (or move the mouse across an auto-mode Do: button), the text
 in the editing box will be processed as a command.
 
-+--------------------+--------------------+--------------------+--------------------+
-|                    | **-ex**            |                    | Creates an Exit    |
-|                    |                    |                    | button in button   |
-|                    |                    |                    | mode, labeled from |
-|                    |                    |                    | top of label       |
-|                    |                    |                    | stack.             |
-+--------------------+--------------------+--------------------+--------------------+
+
+**-ex**
+
+Creates an Exit button in button mode, labeled from top of label stack.
+
 
 In more detail, **-ex** acts as follows: (1) If **-do** mode is on, then
 turn on **-bu** mode and start a row of buttons. (2) If label stack is
@@ -955,19 +876,13 @@ recognizes to -Y. form. Note, this behavior is vestigial from yume2 and
 *will be removed* in a future release of yume3. Yume also converts
 -geometry, if present, to -Yt.
 
-+--------------------+--------------------+--------------------+--------------------+
-|                    | **-Y**\<d\>        |                    | For this option, d |
-|                    |                    |                    | is a digit 0...9.  |
-|                    |                    |                    | The lower 4 bits   |
-|                    |                    |                    | of d control 4     |
-|                    |                    |                    | parameter and      |
-|                    |                    |                    | command debugging  |
-|                    |                    |                    | functions; a       |
-|                    |                    |                    | function is turned |
-|                    |                    |                    | on when its bit is |
-|                    |                    |                    | set, else is       |
-|                    |                    |                    | turned off.        |
-+--------------------+--------------------+--------------------+--------------------+
+
+**-Y**\<d\>
+
+For this option, d is a digit 0...9.  The lower 4 bits of d control 4
+parameter and command debugging functions; a function is turned on
+when its bit is set, else is turned off.
+
 
 If you just want to list parameters as they are processed, put -Y2 at
 the beginning of the parameter list (or at the point where you want
@@ -976,63 +891,30 @@ are clicked, put **-Y8** near the end of the parameter list.
 
 Briefly:
 
-+--------------------+--------------------+--------------------+--------------------+
-|                    | **-Y0**            |                    | Turn off parameter |
-|                    |                    |                    | and command        |
-|                    |                    |                    | debugging.         |
-+--------------------+--------------------+--------------------+--------------------+
-|                    | **-Y1**            |                    | Use this to list   |
-|                    |                    |                    | the wordexp result |
-|                    |                    |                    | array for %- or    |
-|                    |                    |                    | %:-prefaced        |
-|                    |                    |                    | commands, or for   |
-|                    |                    |                    | **-in**            |
-|                    |                    |                    | expansions.        |
-+--------------------+--------------------+--------------------+--------------------+
-|                    | **-Y2**            |                    | Use this to list   |
-|                    |                    |                    | parameters as they |
-|                    |                    |                    | are processed, for |
-|                    |                    |                    | example if you are |
-|                    |                    |                    | having problems    |
-|                    |                    |                    | with correct       |
-|                    |                    |                    | levels of quoting. |
-+--------------------+--------------------+--------------------+--------------------+
-|                    | **-Y3**            |                    | Like **-Y1** plus  |
-|                    |                    |                    | **-Y2**            |
-+--------------------+--------------------+--------------------+--------------------+
-|                    | **-Y4**            |                    | Use this to list   |
-|                    |                    |                    | the objects of the |
-|                    |                    |                    | menu form, for     |
-|                    |                    |                    | example if you     |
-|                    |                    |                    | want to see actual |
-|                    |                    |                    | sizes of menu      |
-|                    |                    |                    | elements.          |
-+--------------------+--------------------+--------------------+--------------------+
-|                    | **-Y5**            |                    | Like **-Y1** plus  |
-|                    |                    |                    | **-Y4**            |
-+--------------------+--------------------+--------------------+--------------------+
-|                    | **-Y6**            |                    | Like **-Y2** plus  |
-|                    |                    |                    | **-Y4**            |
-+--------------------+--------------------+--------------------+--------------------+
-|                    | **-Y7**            |                    | Like **-Y1** plus  |
-|                    |                    |                    | **-Y2** plus       |
-|                    |                    |                    | **-Y4**            |
-+--------------------+--------------------+--------------------+--------------------+
-|                    | **-Y8**            |                    | Use this to print  |
-|                    |                    |                    | the executed       |
-|                    |                    |                    | command each time  |
-|                    |                    |                    | a button is        |
-|                    |                    |                    | clicked or has a   |
-|                    |                    |                    | mouse event. (Or   |
-|                    |                    |                    | use %% at          |
-|                    |                    |                    | beginning of       |
-|                    |                    |                    | command; see       |
-|                    |                    |                    | "COMMENTS:         |
-|                    |                    |                    | Commands")         |
-+--------------------+--------------------+--------------------+--------------------+
-|                    | **-Y9**            |                    | Like **-Y1** plus  |
-|                    |                    |                    | **-Y8**            |
-+--------------------+--------------------+--------------------+--------------------+
+              -Y0    Turn off parameter and command debugging.
+
+              -Y1    Use this to list the wordexp result array for %- or %:-prefaced
+                     commands, or for -in expansions.
+
+              -Y2    Use this to list parameters as they are processed, for example if
+                     you are having problems with correct levels of quoting.
+
+              -Y3    Like -Y1 plus -Y2
+
+              -Y4    Use this to list the objects of the menu form, for example if you
+                     want to see actual sizes of menu elements.
+
+              -Y5    Like -Y1 plus -Y4
+
+              -Y6    Like -Y2 plus -Y4
+
+              -Y7    Like -Y1 plus -Y2 plus -Y4
+
+              -Y8    Use this to print the executed command each time a button is
+                     clicked or has a mouse event.  (Or use %% at beginning of command;
+                     see "COMMENTS: Commands")
+
+              -Y9    Like -Y1 plus -Y8
 
 In more detail:
 
@@ -1132,51 +1014,24 @@ with a percent sign, as described later).
 
 Use of \$SHELL has several ramifications:
 
-+--------------------+--------------------+--------------------+--------------------+
-|                    | •                  |                    | SHELL should be    |
-|                    |                    |                    | defined in yume’s  |
-|                    |                    |                    | environment. If it |
-|                    |                    |                    | isn’t, yume        |
-|                    |                    |                    | probably won’t     |
-|                    |                    |                    | work.              |
-+--------------------+--------------------+--------------------+--------------------+
-|                    | •                  |                    | SHELL probably     |
-|                    |                    |                    | will be defined by |
-|                    |                    |                    | your shell, such   |
-|                    |                    |                    | that menu commands |
-|                    |                    |                    | will act much the  |
-|                    |                    |                    | same way when yume |
-|                    |                    |                    | runs them as when  |
-|                    |                    |                    | you type them at a |
-|                    |                    |                    | shell prompt.      |
-+--------------------+--------------------+--------------------+--------------------+
-|                    | •                  |                    | If your shell      |
-|                    |                    |                    | doesn’t support or |
-|                    |                    |                    | allow -c, set      |
-|                    |                    |                    | SHELL to be the    |
-|                    |                    |                    | path to a shell    |
-|                    |                    |                    | that does support  |
-|                    |                    |                    | -c. Many UNIX      |
-|                    |                    |                    | shells, such as    |
-|                    |                    |                    | ash, bash, csh,    |
-|                    |                    |                    | ksh, sh, tcsh, and |
-|                    |                    |                    | zsh, use -c to     |
-|                    |                    |                    | specify a command  |
-|                    |                    |                    | to a shell.        |
-+--------------------+--------------------+--------------------+--------------------+
-|                    | •                  |                    | If you want to     |
-|                    |                    |                    | write a filter for |
-|                    |                    |                    | menu commands to   |
-|                    |                    |                    | pass through, set  |
-|                    |                    |                    | SHELL to the path  |
-|                    |                    |                    | to the filter, and |
-|                    |                    |                    | make the filter    |
-|                    |                    |                    | accept -c for its  |
-|                    |                    |                    | first parameter,   |
-|                    |                    |                    | and a raw command  |
-|                    |                    |                    | list for its       |
-|                    |                    |                    | second parameter.  |
-+--------------------+--------------------+--------------------+--------------------+
+•       SHELL should be defined in yume's environment.  If it isn't, yume
+probably won't work.
+
+•       SHELL probably will be defined by your shell, such that menu com‐
+mands will act much the same way when yume runs them as when you
+type them at a shell prompt.
+
+•       If your shell doesn't support or allow -c, set SHELL to be the
+path to a shell that does support -c.  Many UNIX shells, such as
+ash, bash, csh, ksh, sh, tcsh, and zsh, use -c to specify a com‐
+mand to a shell.
+
+•       If you want to write a filter for menu commands to pass through,
+set SHELL to the path to the filter, and make the filter accept -c
+for its first parameter, and a raw command list for its second
+parameter.
+
+
 
 A command list that starts with a percent sign (%) is handled
 differently than described above; see next section for details.
@@ -1195,28 +1050,16 @@ In this section, "Command" stands for the shell command sequence of a
 when an associated button is clicked or activated. If Command begins
 begins as shown below left, it will act as shown below right.
 
-+--------------------+--------------------+--------------------+--------------------+
-|                    | %%                 |                    | Print command on   |
-|                    |                    |                    | stdout before it   |
-|                    |                    |                    | is executed        |
-+--------------------+--------------------+--------------------+--------------------+
-|                    | %\#                |                    | Print command on   |
-|                    |                    |                    | stdout, don’t      |
-|                    |                    |                    | execute.           |
-+--------------------+--------------------+--------------------+--------------------+
-|                    | %+                 |                    | Execute command    |
-|                    |                    |                    | without forking.   |
-|                    |                    |                    | (Non-fork)         |
-+--------------------+--------------------+--------------------+--------------------+
-|                    | %-                 |                    | Execute command    |
-|                    |                    |                    | as-is, without     |
-|                    |                    |                    | forking.           |
-|                    |                    |                    | (Non-fork,         |
-|                    |                    |                    | non-SHELL)         |
-+--------------------+--------------------+--------------------+--------------------+
-|                    | %:                 |                    | Execute command    |
-|                    |                    |                    | as-is. (Non-SHELL) |
-+--------------------+--------------------+--------------------+--------------------+
+%%     Print command on stdout before it is executed
+
+%#     Print command on stdout, don't execute.
+
+%+     Execute command without forking. (Non-fork)
+
+%-     Execute command as-is, without forking. (Non-fork, non-SHELL)
+
+%:     Execute command as-is.  (Non-SHELL)
+
 
 Fork, SHELL : The usual command-processing method that yume uses for a
 non-meta Command is fork() to start a process to perform the command,
@@ -1231,36 +1074,16 @@ Non-fork, %+ and %- : When a meta-mode Command is executed without
 forking, in essence yume exits before the Command is performed. This
 allows one to write menus with "popup"-like behavior. For example:
 
-+--------------------+--------------------+--------------------+--------------------+
-|                    | •                  |                    | Menu A can have    |
-|                    |                    |                    | buttons that start |
-|                    |                    |                    | menus B, C, ...,   |
-|                    |                    |                    | within which       |
-|                    |                    |                    | Commands all start |
-|                    |                    |                    | with %+ (non-fork) |
-|                    |                    |                    | or %- (non-fork,   |
-|                    |                    |                    | non-SHELL).        |
-|                    |                    |                    | Clicking a menu-A  |
-|                    |                    |                    | button starts (or  |
-|                    |                    |                    | pops-up) a         |
-|                    |                    |                    | secondary menu;    |
-|                    |                    |                    | when a menu-B,     |
-|                    |                    |                    | menu-C, ... button |
-|                    |                    |                    | is clicked, that   |
-|                    |                    |                    | menu goes away and |
-|                    |                    |                    | the button’s       |
-|                    |                    |                    | associated command |
-|                    |                    |                    | gets executed.     |
-+--------------------+--------------------+--------------------+--------------------+
-|                    | •                  |                    | %+ facilitates     |
-|                    |                    |                    | buttons for        |
-|                    |                    |                    | editing a menu     |
-|                    |                    |                    | script file and    |
-|                    |                    |                    | restarting it, via |
-|                    |                    |                    | formulas like:     |
-+--------------------+--------------------+--------------------+--------------------+
 
--bu -la ’Edit menu’ "gedit \$0" -la ’Reload menu’ "%+\$0"
+•  Menu A can have buttons that start menus B, C, ..., within which
+Commands all start with %+ (non-fork) or %- (non-fork, non-SHELL).
+Clicking a menu-A button starts (or pops-up) a secondary menu;
+when a menu-B, menu-C, ... button is clicked, that menu goes away
+and the button's associated command gets executed.
+
+•  %+ facilitates buttons for editing a menu script file and restarting it, via formulas like:
+
+      -bu -la ’Edit menu’ "gedit \$0" -la ’Reload menu’ "%+\$0"
 
 Non-SHELL, %- and %: : When a meta-mode Command is executed non-SHELL,
 it is expanded by wordexp as usual, but the first word after %- or %:
@@ -1354,39 +1177,19 @@ If your command list is wrong or malformed, you probably will see error
 messages in the window where yume was started. Some general techniques
 for troubleshooting include:
 
-+--------------------+--------------------+--------------------+--------------------+
-|                    | •                  |                    | Try out the        |
-|                    |                    |                    | command at a shell |
-|                    |                    |                    | prompt             |
-+--------------------+--------------------+--------------------+--------------------+
-|                    | •                  |                    | Add temporary echo |
-|                    |                    |                    | commands to        |
-|                    |                    |                    | display command    |
-|                    |                    |                    | text, or preface   |
-|                    |                    |                    | the command list   |
-|                    |                    |                    | with %% (to echo   |
-|                    |                    |                    | command list       |
-|                    |                    |                    | before execution)  |
-|                    |                    |                    | or %\# (to echo    |
-|                    |                    |                    | command list, but  |
-|                    |                    |                    | not execute it).   |
-|                    |                    |                    | (See yume-meta(1), |
-|                    |                    |                    | examples/date-of-f |
-|                    |                    |                    | ile,               |
-|                    |                    |                    | and                |
-|                    |                    |                    | examples/date-of-f |
-|                    |                    |                    | ile.txt.)          |
-+--------------------+--------------------+--------------------+--------------------+
-|                    | •                  |                    | Or, add **-Y4** to |
-|                    |                    |                    | the parameter      |
-|                    |                    |                    | list. See -Y\<d\>  |
-|                    |                    |                    | OPTIONS section.   |
-+--------------------+--------------------+--------------------+--------------------+
-|                    | •                  |                    | Add a temporary    |
-|                    |                    |                    | **-do** group with |
-|                    |                    |                    | the problematic    |
-|                    |                    |                    | command            |
-+--------------------+--------------------+--------------------+--------------------+
+
+•      Try out the command at a shell prompt
+
+•      Add temporary echo commands to display command text, or preface
+the command list with %% (to echo command list before execution)
+or %# (to echo command list, but not execute it).  (See yume-
+meta(1), examples/date-of-file, and examples/date-of-file.txt.)
+
+•      Or, add -Y4 to the parameter list.  See -Y<d> OPTIONS section.
+
+•      Add a temporary -do group with the problematic command
+
+
 
 But before you can use those techniques, you need to identify what
 command has a problem. Don’t depend on line numbers. For an example of
@@ -1545,15 +1348,12 @@ examples of yume use.
 ENVIRONMENT
 -----------
 
-+--------------------+--------------------+--------------------+--------------------+
-|                    | SHELL              |                    | yume uses the      |
-|                    |                    |                    | value of           |
-|                    |                    |                    | environment        |
-|                    |                    |                    | variable SHELL as  |
-|                    |                    |                    | the shell it       |
-|                    |                    |                    | invokes to perform |
-|                    |                    |                    | commands.          |
-+--------------------+--------------------+--------------------+--------------------+
+
+SHELL
+
+yume uses the value of environment variable SHELL as the shell it
+invokes to perform commands.
+
 
 Please see section DIAGNOSTICS, WARNINGS, CAVEATS regarding the
 environment available to the shell commands that yume runs.
