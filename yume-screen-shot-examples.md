@@ -1,6 +1,6 @@
 ## Example screen shots for yume3 menu program
 
-### Here are links to sections in this document:
+###  <a name=tops></a>Links to sections in this document:
 
 -   [**Notes**](#notes) Notes about this document and related ones
 -   [**abc-def-ghi** example](#abc-def-ghi) (Output Redirection)
@@ -85,7 +85,7 @@ Example screen shots and brief explanations
 
     * * * * *
 
-    [Return to top](#)
+    [Return to top](#tops)
 
 -   ### <a name=button-widths></a> button-widths : Control of relative-widths example
 
@@ -108,7 +108,7 @@ Example screen shots and brief explanations
 
     * * * * *
 
-    [Return to top](#)
+    [Return to top](#tops)
 
 -   ### <a name=bw-and-quanta></a> bw-and-quanta : -at, -bw, -de, and -in examples
 
@@ -137,7 +137,7 @@ Example screen shots and brief explanations
 
     * * * * *
 
-    [Return to top](#)
+    [Return to top](#tops)
 
 -   ### <a name=calc-wrap></a> calc-wrap : -iv example
 
@@ -153,7 +153,7 @@ Example screen shots and brief explanations
 
     * * * * *
 
-    [Return to top](#)
+    [Return to top](#tops)
 
 -   ### <a name=calc-wrap2></a> calc-wrap2 : -at and -bw examples
 
@@ -171,7 +171,7 @@ Example screen shots and brief explanations
 
     * * * * *
 
-    [Return to top](#)
+    [Return to top](#tops)
 
 -   ### <a name=date-of-file></a> date-of-file : Meta-mode-controls example
 
@@ -197,7 +197,7 @@ Example screen shots and brief explanations
 
     * * * * *
 
-    [Return to top](#)
+    [Return to top](#tops)
 
 -   ### <a name=errors-demo></a> errors-demo : Error-messages example
 
@@ -211,7 +211,7 @@ Example screen shots and brief explanations
 
     * * * * *
 
-    [Return to top](#)
+    [Return to top](#tops)
 
 -   ### <a name=example-starter1></a> example-starter1
 
@@ -223,7 +223,7 @@ Example screen shots and brief explanations
 
     * * * * *
 
-    [Return to top](#)
+    [Return to top](#tops)
 
 -   ### <a name=example-starter2></a> example-starter2
 
@@ -242,7 +242,7 @@ Example screen shots and brief explanations
 
     * * * * *
 
-    [Return to top](#)
+    [Return to top](#tops)
 
 -   ### <a name=example-starter3></a> example-starter3
 
@@ -272,7 +272,7 @@ Example screen shots and brief explanations
 
     * * * * *
 
-    [Return to top](#)
+    [Return to top](#tops)
 
 -   ### <a name=example-starter4></a> example-starter4
 
@@ -287,7 +287,7 @@ Example screen shots and brief explanations
 
     * * * * *
 
-    [Return to top](#)
+    [Return to top](#tops)
 
 -   ### <a name=find-ls-count></a> find-ls-count : xclip-with-yume example
 
@@ -333,7 +333,7 @@ Example screen shots and brief explanations
 
     * * * * *
 
-    [Return to top](#)
+    [Return to top](#tops)
 
 -   ### <a name=lac></a> lac : C compilation aid
 
@@ -412,7 +412,7 @@ Example screen shots and brief explanations
 
     * * * * *
 
-    [Return to top](#)
+    [Return to top](#tops)
 
 -   ### <a name=lacc></a> lacc : C++ compilation aid
 
@@ -450,7 +450,7 @@ Example screen shots and brief explanations
 
     * * * * *
 
-    [Return to top](#)
+    [Return to top](#tops)
 
 -   ### <a name=lala></a> lala : Latest-Latex-file Latex aid
 
@@ -501,7 +501,7 @@ Example screen shots and brief explanations
 
     * * * * *
 
-    [Return to top](#)
+    [Return to top](#tops)
 
 -   ### <a name=menu-at-var></a> menu-at-var : Variable-location-of-menu example
 
@@ -528,7 +528,7 @@ Example screen shots and brief explanations
 
     * * * * *
 
-    [Return to top](#)
+    [Return to top](#tops)
 
 -   ### <a name=play-sound-delay></a> play-sound-delay : Script example that plays a sound after a delay
 
@@ -559,7 +559,7 @@ Example screen shots and brief explanations
 
     * * * * *
 
-    [Return to top](#)
+    [Return to top](#tops)
 
 -   ### <a name=screen-save></a> screen-save : Save screen-shots utility
 
@@ -591,7 +591,7 @@ Example screen shots and brief explanations
 
     * * * * *
 
-    [Return to top](#)
+    [Return to top](#tops)
 
 -   ### <a name=svn-buttons></a> svn-buttons : SVN utility aid
 
@@ -650,7 +650,7 @@ Example screen shots and brief explanations
 
     * * * * *
 
-    [Return to top](#)
+    [Return to top](#tops)
 
 -   ### <a name=test-y-1></a> test-y-1 : Otherly-labeled "exit" button
 
@@ -667,7 +667,7 @@ Example screen shots and brief explanations
 
     * * * * *
 
-    [Return to top](#)
+    [Return to top](#tops)
 
 -   ### <a name=test-y-2></a> test-y-2 : **%+** metacommand
 
@@ -687,7 +687,7 @@ Example screen shots and brief explanations
 
     * * * * *
 
-    [Return to top](#)
+    [Return to top](#tops)
 
 -   ### <a name=test-y-4></a> test-y-4 : Special-purpose xterms; **%:** and **%-** metacommands
 
@@ -714,7 +714,7 @@ Example screen shots and brief explanations
 
     * * * * *
 
-    [Return to top](#)
+    [Return to top](#tops)
 
 -   ### <a name=test-y-5></a> test-y-5 : Different-colored buttons example
 
@@ -766,7 +766,7 @@ Example screen shots and brief explanations
 
     * * * * *
 
-    [Return to top](#)
+    [Return to top](#tops)
 
 -   ### <a name=test-y-6></a> test-y-6 : Single-, Double-, and Backslash Quoting examples
 
@@ -801,7 +801,7 @@ Example screen shots and brief explanations
 
     * * * * *
 
-    [Return to top](#)
+    [Return to top](#tops)
 
 -   ### <a name=um1></a> um1 : Open URL in Netscape example
 
@@ -813,7 +813,7 @@ Example screen shots and brief explanations
 
     * * * * *
 
-    [Return to top](#)
+    [Return to top](#tops)
 
 -   ### <a name=um2></a> um2 : Open URL in Firefox example
 
@@ -825,7 +825,7 @@ Example screen shots and brief explanations
 
     * * * * *
 
-    [Return to top](#)
+    [Return to top](#tops)
 
 -   ### <a name=um3></a> um3 : xterm cal -3, cdplay, eject examples
 
@@ -842,7 +842,7 @@ Example screen shots and brief explanations
 
     * * * * *
 
-    [Return to top](#)
+    [Return to top](#tops)
 
 -   ### <a name=um4></a> um4 : xclip + firefox examples
 
@@ -862,7 +862,7 @@ Example screen shots and brief explanations
 
     * * * * *
 
-    [Return to top](#)
+    [Return to top](#tops)
 
 -   ### <a name=um5></a> um5 : H:M:S, dc, and factor examples
 
@@ -909,7 +909,7 @@ Example screen shots and brief explanations
 
     * * * * *
 
-    [Return to top](#)
+    [Return to top](#tops)
 
 -   ### <a name=um6></a> um6 : xclip + host, whois, dig example
 
@@ -927,7 +927,7 @@ Example screen shots and brief explanations
 
     * * * * *
 
-    [Return to top](#)
+    [Return to top](#tops)
 
 -   ### <a name=url-and-misc></a> url-and-misc : um1-um6 composite example
 
@@ -954,7 +954,7 @@ Example screen shots and brief explanations
 
     * * * * *
 
-    [Return to top](#)
+    [Return to top](#tops)
 
 -   ### <a name=wordexp-vals></a> wordexp-vals : Shell Special Parameter expressions example
 
@@ -1015,7 +1015,7 @@ Example screen shots and brief explanations
 
     * * * * *
 
-    [Return to top](#)
+    [Return to top](#tops)
 
 -   ### <a name=xterms-w-sh></a> xterms-w-sh : More meta-mode examples
 
@@ -1043,7 +1043,7 @@ Example screen shots and brief explanations
 
     * * * * *
 
-    [Return to top](#)
+    [Return to top](#tops)
 
 -   ### <a name=yume-examples></a> yume-examples : Small menu to start example-starter4
 
@@ -1067,6 +1067,6 @@ Example screen shots and brief explanations
 
     * * * * *
 
-    [Return to top](#)
+    [Return to top](#tops)
 
 ``
