@@ -1,9 +1,9 @@
 Screen shots for yume3 (yume) easy custom menus program
 =======================================================
 
-[Sun Jan 21 11:27:04 MST 2018: Images, links to code, and links to
-explanatory notes are working ok in this version; but local links not
-yet, due to markdown missing anchors]
+[21 Jan 2018: Images, links to code, and links to notes appear to be
+ok in this version; please report errors, if found, via [yume3 project
+Issues service](https://github.com/ghjwp7/yume3/issues)]
 
 The yume distribution provides an **examples/** directory that contains
 a few dozen examples of yume usage. This web page lists most of those
