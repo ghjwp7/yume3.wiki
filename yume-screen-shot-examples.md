@@ -52,17 +52,17 @@
 
 1. Images, links to code, and links to notes appear to be
 ok in this version; please report errors, if any, via [yume3 project
-**Issues** service](https://github.com/ghjwp7/yume3/issues)]
+**Issues** service](https://github.com/ghjwp7/yume3/issues)
 
 2. The yume distribution provides an **examples/** directory that contains
 a few dozen examples of yume usage. This web page lists most of those
 examples, via screen shots, brief explanations, and links to example
 sources and explanatory files.
 
-3. If you create useful or exemplary yume scripts yourself, please feel
-free to contribute them for inclusion in the **examples/** directory.
-Send email to yume at pat7.com. Subject must begin with the word
-**yume**.
+3. If you create useful or exemplary yume scripts yourself, please
+feel free to contribute them for inclusion in the **examples/**
+directory.  Send email to yume at pat7.com. Start the subject with the
+word **yume**.  Or click the **Issues** link above.
 
 
 Example screen shots and brief explanations
@@ -105,7 +105,6 @@ Example screen shots and brief explanations
     Menu 3 has a "-bw dc" switch near its beginning, and a "-bw bbba"
     just before the last line. In this line of four buttons, the first
     three each get 2/7 of the line width, and the other button gets 1/7.
-    \
 
     * * * * *
 
@@ -134,7 +133,7 @@ Example screen shots and brief explanations
     The title of each menu-window shows which button-size controls it
     uses. \
     Please see the [explanatory note](bw-and-quanta.txt) for further
-    information about this example. \
+    information about this example.
 
     * * * * *
 
@@ -150,7 +149,7 @@ Example screen shots and brief explanations
     command-line-style calculation program, with edit-boxes for
     parameter values and a click button to run the program. \
     Please see the [explanatory note](calc-wrap.txt) for further
-    information about this example. \
+    information about this example.
 
     * * * * *
 
@@ -168,7 +167,7 @@ Example screen shots and brief explanations
     of sizes and absolute sizes. It also displays a few comments and a
     list of -at and -bw parameter values for the menus it created. \
     Please see the [explanatory note](calc-wrap2.txt) for further
-    information about this example. \
+    information about this example.
 
     * * * * *
 
@@ -196,8 +195,6 @@ Example screen shots and brief explanations
     Other meta-mode examples include [test-y-2](#test-y-2),
     [test-y-4](#test-y-4), and [xterms-w-sh](#xterms-w-sh).
 
-    \
-
     * * * * *
 
     [Return to top](#)
@@ -210,7 +207,7 @@ Example screen shots and brief explanations
     \
     **errors-demo** displays examples of error codes that occur when
     yume is invoked incorrectly. The [explanatory note](errors-demo.txt)
-    has a few more comments and shows the output as of March, 2009. \
+    has a few more comments and shows the output as of March, 2009.
 
     * * * * *
 
