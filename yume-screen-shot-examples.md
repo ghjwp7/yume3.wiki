@@ -1,6 +1,6 @@
-Screen shots for yume3 easy custom menus program
+## Example screen shots for yume3 menu program
 
-Here are local links to sections within this document:
+### Here are links to sections in this document:
 
 -   [**Notes**](#notes) Notes about this document and related ones
 -   [**abc-def-ghi** example](#abc-def-ghi) (Output Redirection)
