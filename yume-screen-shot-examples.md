@@ -1018,7 +1018,7 @@ Example screen shots and brief explanations
 
     [Return to top](#)
 
--   ### <a name=-examples></a> xterms-w-sh : More meta-mode examples
+-   ### <a name=xterms-w-sh></a> xterms-w-sh : More meta-mode examples
 
     ![eg-picture-54](img/eg-ss-54.jpg) \
     Link to [code](../blob/master/examples/xterms-w-sh)
