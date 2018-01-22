@@ -66,7 +66,7 @@ sections within this document.
 Example screen shots and brief explanations
 -------------------------------------------
 
--   ###<a name=abc-def-ghi></a> abc-def-ghi : Redirection example
+-   ### <a name=abc-def-ghi></a> abc-def-ghi : Redirection example
 
     ![eg-picture-10](img/eg-ss-10.jpg) \
     Link to [code](../blob/master/examples/abc-def-ghi) \
@@ -85,7 +85,7 @@ Example screen shots and brief explanations
 
     [Return to top](#)
 
--   ###<a name=-examples></a> button-widths : Control of relative-widths example
+-   ### <a name=-examples></a> button-widths : Control of relative-widths example
 
     ![eg-picture-11](img/eg-ss-11.jpg)
     ![eg-picture-12](img/eg-ss-12.jpg)
@@ -109,7 +109,7 @@ Example screen shots and brief explanations
 
     [Return to top](#)
 
--   ###<a name=bw-and-quanta></a> bw-and-quanta : -at, -bw, -de, and -in examples
+-   ### <a name=bw-and-quanta></a> bw-and-quanta : -at, -bw, -de, and -in examples
 
     ![eg-picture-14](img/eg-ss-14.jpg)
     ![eg-picture-15](img/eg-ss-15.jpg)
@@ -138,7 +138,7 @@ Example screen shots and brief explanations
 
     [Return to top](#)
 
--   ###<a name=calc-wrap></a> calc-wrap : -iv example
+-   ### <a name=calc-wrap></a> calc-wrap : -iv example
 
     ![eg-picture-18](img/eg-ss-18.jpg) \
     Link to [code](../blob/master/examples/calc-wrap) \
@@ -154,7 +154,7 @@ Example screen shots and brief explanations
 
     [Return to top](#)
 
--   ###<a name=calc-wrap2></a> calc-wrap2 : -at and -bw examples
+-   ### <a name=calc-wrap2></a> calc-wrap2 : -at and -bw examples
 
     ![eg-picture-19](img/eg-ss-19.jpg)
     ![eg-picture-20](img/eg-ss-20.jpg) \
@@ -172,7 +172,7 @@ Example screen shots and brief explanations
 
     [Return to top](#)
 
--   ###<a name=date-of-file></a> date-of-file : Meta-mode-controls example
+-   ### <a name=date-of-file></a> date-of-file : Meta-mode-controls example
 
     ![eg-picture-21](img/eg-ss-21.jpg) \
     Link to [code](../blob/master/examples/date-of-file) \
@@ -200,7 +200,7 @@ Example screen shots and brief explanations
 
     [Return to top](#)
 
--   ###<a name=errors-demo></a> errors-demo : Error-messages example
+-   ### <a name=errors-demo></a> errors-demo : Error-messages example
 
     [This example produces console output, no images.] \
     Link to [code](../blob/master/examples/errors-demo) \
@@ -214,7 +214,7 @@ Example screen shots and brief explanations
 
     [Return to top](#)
 
--   ###<a name=example-starter1></a> example-starter1
+-   ### <a name=example-starter1></a> example-starter1
 
     ![eg-picture-22](img/eg-ss-22.jpg) \
     Link to [code](../blob/master/examples/example-starter1) \
@@ -226,7 +226,7 @@ Example screen shots and brief explanations
 
     [Return to top](#)
 
--   ###<a name=example-starter2></a> example-starter2
+-   ### <a name=example-starter2></a> example-starter2
 
     [Image shown half-scale and truncated for brevity]
     ![eg-picture-24](img/eg-ss-24.jpg) \
@@ -245,7 +245,7 @@ Example screen shots and brief explanations
 
     [Return to top](#)
 
--   ###<a name=example-starter3></a> example-starter3
+-   ### <a name=example-starter3></a> example-starter3
 
     ![eg-picture-25](img/eg-ss-25.jpg) \
     Link to [code](../blob/master/examples/example-starter3) \
@@ -275,7 +275,7 @@ Example screen shots and brief explanations
 
     [Return to top](#)
 
--   ###<a name=example-starter4></a> example-starter4
+-   ### <a name=example-starter4></a> example-starter4
 
     ![eg-picture-26](img/eg-ss-26.jpg) \
     Link to [code](../blob/master/examples/example-starter4) \
@@ -290,7 +290,7 @@ Example screen shots and brief explanations
 
     [Return to top](#)
 
--   ###<a name=find-ls-count></a> find-ls-count : xclip-with-yume example
+-   ### <a name=find-ls-count></a> find-ls-count : xclip-with-yume example
 
     ![eg-picture-27](img/eg-ss-27.jpg) \
     Link to [code](../blob/master/examples/find-ls-count) \
@@ -336,7 +336,7 @@ Example screen shots and brief explanations
 
     [Return to top](#)
 
--   ###<a name=lac></a> lac : C compilation aid
+-   ### <a name=lac></a> lac : C compilation aid
 
     ![eg-picture-28](img/eg-ss-28.jpg)
     ![eg-picture-30](img/eg-ss-30.jpg) \
@@ -415,7 +415,7 @@ Example screen shots and brief explanations
 
     [Return to top](#)
 
--   ###<a name=lacc></a> lacc : C++ compilation aid
+-   ### <a name=lacc></a> lacc : C++ compilation aid
 
     ![eg-picture-32](img/eg-ss-32.jpg) \
     Link to [code](../blob/master/examples/lacc) \
@@ -453,7 +453,7 @@ Example screen shots and brief explanations
 
     [Return to top](#)
 
--   ###<a name=lala></a> lala : Latest-Latex-file Latex aid
+-   ### <a name=lala></a> lala : Latest-Latex-file Latex aid
 
     ![eg-picture-33](img/eg-ss-33.jpg)
     ![eg-picture-34](img/eg-ss-34.jpg) \
@@ -504,7 +504,7 @@ Example screen shots and brief explanations
 
     [Return to top](#)
 
--   ###<a name=menu-at-var></a> menu-at-var : Variable-location-of-menu example
+-   ### <a name=menu-at-var></a> menu-at-var : Variable-location-of-menu example
 
     ![eg-picture-35](img/eg-ss-35.jpg) \
     Link to [code](../blob/master/examples/menu-at-var) \
@@ -531,7 +531,7 @@ Example screen shots and brief explanations
 
     [Return to top](#)
 
--   ###<a name=play-sound-delay></a> play-sound-delay : Script example that plays a sound after a delay
+-   ### <a name=play-sound-delay></a> play-sound-delay : Script example that plays a sound after a delay
 
     ![eg-picture-36](img/eg-ss-36.jpg) \
     Link to [code](../blob/master/examples/play-sound-delay) \
@@ -562,7 +562,7 @@ Example screen shots and brief explanations
 
     [Return to top](#)
 
--   ###<a name=screen-save></a> screen-save : Save screen-shots utility
+-   ### <a name=screen-save></a> screen-save : Save screen-shots utility
 
     ![eg-picture-37](img/eg-ss-37.jpg) \
     Link to [code](../blob/master/examples/screen-save) \
@@ -594,7 +594,7 @@ Example screen shots and brief explanations
 
     [Return to top](#)
 
--   ###<a name=svn-buttons></a> svn-buttons : SVN utility aid
+-   ### <a name=svn-buttons></a> svn-buttons : SVN utility aid
 
     ![eg-picture-38](img/eg-ss-38.jpg) \
     Link to [code](../blob/master/examples/svn-buttons) \
@@ -653,10 +653,10 @@ Example screen shots and brief explanations
 
     [Return to top](#)
 
--   ###<a name=test-y-1></a> test-y-1 : Otherly-labeled "exit" button
+-   ### <a name=test-y-1></a> test-y-1 : Otherly-labeled "exit" button
 
-    ![eg-picture-](img/eg-ss-39.jpg)
-    ![eg-picture-](img/eg-ss-40.jpg) \
+    ![eg-picture-39](img/eg-ss-39.jpg)
+    ![eg-picture-40](img/eg-ss-40.jpg) \
     Link to [code](../blob/master/examples/test-y-1) \
     **test-y-1** contains two yume commands to create two
     nearly-equivalent menus as illustrated above. These menus are
@@ -670,9 +670,9 @@ Example screen shots and brief explanations
 
     [Return to top](#)
 
--   ###<a name=test-y-2></a> test-y-2 : **%+** metacommand
+-   ### <a name=test-y-2></a> test-y-2 : **%+** metacommand
 
-    ![eg-picture-](img/eg-ss-41.jpg) \
+    ![eg-picture-41](img/eg-ss-41.jpg) \
     Link to [code](../blob/master/examples/test-y-2) \
     **test-y-2** contains a yume command to create a menu as illustrated
     above. The command string associated with the "**d+du**" button is
@@ -690,9 +690,9 @@ Example screen shots and brief explanations
 
     [Return to top](#)
 
--   ###<a name=test-y-4></a> test-y-4 : Special-purpose xterms; **%:** and **%-** metacommands
+-   ### <a name=test-y-4></a> test-y-4 : Special-purpose xterms; **%:** and **%-** metacommands
 
-    ![eg-picture-](img/eg-ss-42.jpg) \
+    ![eg-picture-42](img/eg-ss-42.jpg) \
     Link to [code](../blob/master/examples/test-y-4) \
     **test-y-4** contains a yume command to create a menu as illustrated
     above (at 3/4 scale). The command in the top textbox creates an
@@ -717,9 +717,9 @@ Example screen shots and brief explanations
 
     [Return to top](#)
 
--   ###<a name=test-y-5></a> test-y-5 : Different-colored buttons example
+-   ### <a name=test-y-5></a> test-y-5 : Different-colored buttons example
 
-    ![eg-picture-](img/eg-ss-43.jpg) \
+    ![eg-picture-43](img/eg-ss-43.jpg) \
     Link to [code](../blob/master/examples/test-y-5) \
     **test-y-5** contains a yume command illustrating use of the
     `-de gtkrc` option switch to select a particular gtkrc file, and in
@@ -769,7 +769,7 @@ Example screen shots and brief explanations
 
     [Return to top](#)
 
--   ###<a name=test-y-6></a> test-y-6 : Single-, Double-, and Backslash Quoting examples
+-   ### <a name=test-y-6></a> test-y-6 : Single-, Double-, and Backslash Quoting examples
 
     ![eg-picture-44](img/eg-ss-44.jpg) \
     Link to [code](../blob/master/examples/test-y-6) \
@@ -804,9 +804,9 @@ Example screen shots and brief explanations
 
     [Return to top](#)
 
--   ###<a name=um1></a> um1 : Open URL in Netscape example
+-   ### <a name=um1></a> um1 : Open URL in Netscape example
 
-    ![eg-picture-](img/eg-ss-45.jpg) \
+    ![eg-picture-45](img/eg-ss-45.jpg) \
     Link to [code](../blob/master/examples/um1) \
     Link to [explanatory note](../blob/master/examples/um1.txt) \
     **um1** illustrates yume menu buttons that open specific URL's in
@@ -816,9 +816,9 @@ Example screen shots and brief explanations
 
     [Return to top](#)
 
--   ###<a name=um2></a> um2 : Open URL in Firefox example
+-   ### <a name=um2></a> um2 : Open URL in Firefox example
 
-    ![eg-picture-](img/eg-ss-46.jpg) \
+    ![eg-picture-46](img/eg-ss-46.jpg) \
     Link to [code](../blob/master/examples/um2) \
     Link to [explanatory note](../blob/master/examples/um2.txt) \
     **um2** illustrates yume menu buttons that open specific URL's in
@@ -828,10 +828,10 @@ Example screen shots and brief explanations
 
     [Return to top](#)
 
--   ###<a name=um3></a> um3 : xterm cal -3, cdplay, eject examples
+-   ### <a name=um3></a> um3 : xterm cal -3, cdplay, eject examples
 
-    ![eg-picture-](img/eg-ss-47.jpg)
-    ![eg-picture-](img/eg-ss-48.jpg) \
+    ![eg-picture-47](img/eg-ss-47.jpg)
+    ![eg-picture-48](img/eg-ss-48.jpg) \
     Link to [code](../blob/master/examples/um3) \
     Link to [explanatory note](../blob/master/examples/um3.txt) \
     **um3** illustrates yume menu buttons that display a three-month
@@ -845,9 +845,9 @@ Example screen shots and brief explanations
 
     [Return to top](#)
 
--   ###<a name=um4></a> um4 : xclip + firefox examples
+-   ### <a name=um4></a> um4 : xclip + firefox examples
 
-    ![eg-picture-](img/eg-ss-49.jpg) \
+    ![eg-picture-49](img/eg-ss-49.jpg) \
     Link to [code](../blob/master/examples/um4) \
     Link to [explanatory note](../blob/master/examples/um4.txt) \
     **um4** illustrates use of xclip for opening clipped URL's or
@@ -865,9 +865,9 @@ Example screen shots and brief explanations
 
     [Return to top](#)
 
--   ###<a name=um5></a> um5 : H:M:S, dc, and factor examples
+-   ### <a name=um5></a> um5 : H:M:S, dc, and factor examples
 
-    ![eg-picture-](img/eg-ss-50.jpg) \
+    ![eg-picture-50](img/eg-ss-50.jpg) \
     Link to [code](../blob/master/examples/um5) \
     Link to [explanatory note](../blob/master/examples/um5.txt) \
     **um5** illustrates use of xclip together with dc and factor for
@@ -912,9 +912,9 @@ Example screen shots and brief explanations
 
     [Return to top](#)
 
--   ###<a name=um6></a> um6 : xclip + host, whois, dig example
+-   ### <a name=um6></a> um6 : xclip + host, whois, dig example
 
-    ![eg-picture-](img/eg-ss-51.jpg) \
+    ![eg-picture-51](img/eg-ss-51.jpg) \
     Link to [code](../blob/master/examples/um6) \
     Link to [explanatory note](../blob/master/examples/um6.txt) \
     **um6** illustrates use of xclip together with host, whois, and dig.
@@ -930,9 +930,9 @@ Example screen shots and brief explanations
 
     [Return to top](#)
 
--   ###<a name=url-and-misc></a> url-and-misc : um1-um6 composite example
+-   ### <a name=url-and-misc></a> url-and-misc : um1-um6 composite example
 
-    ![eg-picture-](img/eg-ss-52.jpg) \
+    ![eg-picture-52](img/eg-ss-52.jpg) \
     Link to [code](../blob/master/examples/url-and-misc) \
     Link to [explanatory note](../blob/master/examples/url-and-misc.txt)
     \
@@ -957,9 +957,9 @@ Example screen shots and brief explanations
 
     [Return to top](#)
 
--   ###<a name=wordexp-vals></a> wordexp-vals : Shell Special Parameter expressions example
+-   ### <a name=wordexp-vals></a> wordexp-vals : Shell Special Parameter expressions example
 
-    ![eg-picture-](img/eg-ss-53.jpg) \
+    ![eg-picture-53](img/eg-ss-53.jpg) \
     Link to [code](../blob/master/examples/wordexp-vals)
 
     **wordexp-vals** illustrates use of shell Special Parameter
@@ -1018,9 +1018,9 @@ Example screen shots and brief explanations
 
     [Return to top](#)
 
--   ###<a name=-examples></a> xterms-w-sh : More meta-mode examples
+-   ### <a name=-examples></a> xterms-w-sh : More meta-mode examples
 
-    ![eg-picture-](img/eg-ss-54.jpg) \
+    ![eg-picture-54](img/eg-ss-54.jpg) \
     Link to [code](../blob/master/examples/xterms-w-sh)
 
     The menu presented by **xterms-w-sh** contains `do:` blocks with
@@ -1046,9 +1046,9 @@ Example screen shots and brief explanations
 
     [Return to top](#)
 
--   ###<a name=yume-examples></a> yume-examples : Small menu to start example-starter4
+-   ### <a name=yume-examples></a> yume-examples : Small menu to start example-starter4
 
-    ![eg-picture-](img/eg-ss-55.jpg) \
+    ![eg-picture-55](img/eg-ss-55.jpg) \
     Link to [code](../blob/master/examples/yume-examples) \
     Link to [explanatory
     note](../blob/master/examples/yume-examples.txt) \
