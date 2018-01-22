@@ -1,23 +1,8 @@
-Screen shots for yume3 (yume) easy custom menus program
-=======================================================
+Screen shots for yume3 easy custom menus program
 
-[21 Jan 2018: Images, links to code, and links to notes appear to be
-ok in this version; please report errors, if found, via [yume3 project
-Issues service](https://github.com/ghjwp7/yume3/issues)]
+Here are local links to sections within this document:
 
-The yume distribution provides an **examples/** directory that contains
-a few dozen examples of yume usage. This web page lists most of those
-examples, via screen shots, brief explanations, and links to example
-sources and explanatory files.
-
-If you create useful or exemplary yume scripts yourself, please feel
-free to contribute them for inclusion in the **examples/** directory.
-Send email to yume at pat7.com. Subject must begin with the word
-**yume**.
-
-The following local links [were supposed to] take you to the indicated
-sections within this document.
-
+-   [**Notes**](#notes) Notes about this document and related ones
 -   [**abc-def-ghi** example](#abc-def-ghi) (Output Redirection)
 -   [**button-widths** example](#button-widths) (Relative button-widths)
 -   [**bw-and-quanta** example](#bw-and-quanta) (Button-width quanta)
@@ -62,6 +47,23 @@ sections within this document.
 -   [**xterms-w-sh** example](#xterms-w-sh) (More meta-mode examples)
 -   [**yume-examples** example](#yume-examples) (To start
     example-starter4)
+    
+### <a name=notes></a> Notes
+
+1. Images, links to code, and links to notes appear to be
+ok in this version; please report errors, if any, via [yume3 project
+**Issues** service](https://github.com/ghjwp7/yume3/issues)]
+
+2. The yume distribution provides an **examples/** directory that contains
+a few dozen examples of yume usage. This web page lists most of those
+examples, via screen shots, brief explanations, and links to example
+sources and explanatory files.
+
+3. If you create useful or exemplary yume scripts yourself, please feel
+free to contribute them for inclusion in the **examples/** directory.
+Send email to yume at pat7.com. Subject must begin with the word
+**yume**.
+
 
 Example screen shots and brief explanations
 -------------------------------------------
