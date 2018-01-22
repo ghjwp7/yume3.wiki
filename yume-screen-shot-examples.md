@@ -85,7 +85,7 @@ Example screen shots and brief explanations
 
     [Return to top](#)
 
--   ### <a name=-examples></a> button-widths : Control of relative-widths example
+-   ### <a name=button-widths></a> button-widths : Control of relative-widths example
 
     ![eg-picture-11](img/eg-ss-11.jpg)
     ![eg-picture-12](img/eg-ss-12.jpg)
