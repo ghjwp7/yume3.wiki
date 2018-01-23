@@ -5,7 +5,7 @@ A PDF version of `man yume` appears in [doc/yume.1.pdf](https://github.com/ghjwp
 
 A PDF version of `man yume-examples` appears in [doc/yume-examples.1.pdf](https://github.com/ghjwp7/yume3/tree/master/doc/yume-examples.1.pdf).
 
-======
+---
 
 ## Demo screen shots :
 
