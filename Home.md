@@ -1,7 +1,12 @@
-# Welcome to the yume3 wiki!
+### Welcome to the yume3 wiki!
 
 ## `man yume` :
-A version of text from `man yume` is [available here.](https://github.com/ghjwp7/yume3/wiki/Text-from-yume-man-page)  Later it will be replaced with a better rendition.
+A PDF version of `man yume` appears in [doc/yume.1.pdf](https://github.com/ghjwp7/yume3/tree/master/doc/yume.1.pdf).
+
+A PDF version of `man yume-examples` appears in [doc/yume-examples.1.pdf](https://github.com/ghjwp7/yume3/tree/master/doc/yume-examples.1.pdf).
+
+===
+===
 
 ## Demo screen shots :
 
