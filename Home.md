@@ -9,8 +9,6 @@ A PDF version of `man yume-examples` appears in [doc/yume-examples.1.pdf](https:
 
 ---
 
----
-
 ## Demo screen shots :
 
 Wiki page [yume screen shot examples](yume-screen-shot-examples) lists about three dozen example yume scripts, most with screen-shots and links to their code.  Additional-note links are given for some of the scripts.
