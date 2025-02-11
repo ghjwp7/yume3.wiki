@@ -1,5 +1,7 @@
 ## Example screen shots for yume3 menu program
 
+Note, menu colors on current systems [ca 2025] may differ from those shown in examples, because usage of gtkrc (a resource file for gtk) has changed since the examples were recorded in March, 2011.  Eg, on Ubuntu 24 / Gnome / Gnome Shell, buttons show up with black foreground, white background.
+
 ###  <a name=tops></a>Links to sections in this document:
 
 -   [**Notes**](#notes) Notes about this document and related ones
